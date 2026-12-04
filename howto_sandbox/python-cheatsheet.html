@@ -187,6 +187,32 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   </li>
       </ul>
   </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" aria-controls="quarto-sidebar-section-2" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-2-label">How-to &amp; sandbox</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-2" aria-labelledby="quarto-sidebar-section-2-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../howto_sandbox/index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">FB2NRP — How‑To &amp; Sandbox (Colab/Jupyter)</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../howto_sandbox/Introduction-Notebook.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Introduction to Colab &amp; Python (for FB2NEP)</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../howto_sandbox/Playground.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Playground (Sandbox)</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
     </ul>
     </div>
 </nav>
@@ -197,21 +223,21 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
     <h2 id="toc-title">On this page</h2>
    
   <ul>
-  <li><a href="#fb2nep-python-cheatsheet-colabjupyter" id="toc-fb2nep-python-cheatsheet-colabjupyter" class="nav-link active" data-scroll-target="#fb2nep-python-cheatsheet-colabjupyter"><span class="header-section-number">1</span> FB2NEP Python Cheat‑Sheet (Colab/Jupyter)</a>
+  <li><a href="#fb2nep-python-cheatsheet-colabjupyter" id="toc-fb2nep-python-cheatsheet-colabjupyter" class="nav-link active" data-scroll-target="#fb2nep-python-cheatsheet-colabjupyter">FB2NEP Python Cheat‑Sheet (Colab/Jupyter)</a>
   <ul class="collapse">
-  <li><a href="#imports" id="toc-imports" class="nav-link" data-scroll-target="#imports"><span class="header-section-number">1.1</span> 0) Imports</a></li>
-  <li><a href="#load-save-data" id="toc-load-save-data" class="nav-link" data-scroll-target="#load-save-data"><span class="header-section-number">1.2</span> 1) Load / save data</a></li>
-  <li><a href="#quick-look" id="toc-quick-look" class="nav-link" data-scroll-target="#quick-look"><span class="header-section-number">1.3</span> 2) Quick look</a></li>
-  <li><a href="#select-filter-transform" id="toc-select-filter-transform" class="nav-link" data-scroll-target="#select-filter-transform"><span class="header-section-number">1.4</span> 3) Select / filter / transform</a></li>
-  <li><a href="#grouping-summaries" id="toc-grouping-summaries" class="nav-link" data-scroll-target="#grouping-summaries"><span class="header-section-number">1.5</span> 4) Grouping &amp; summaries</a></li>
-  <li><a href="#plotting-quick" id="toc-plotting-quick" class="nav-link" data-scroll-target="#plotting-quick"><span class="header-section-number">1.6</span> 5) Plotting (quick)</a></li>
-  <li><a href="#basic-stats" id="toc-basic-stats" class="nav-link" data-scroll-target="#basic-stats"><span class="header-section-number">1.7</span> 6) Basic stats</a></li>
-  <li><a href="#simple-models-statsmodels" id="toc-simple-models-statsmodels" class="nav-link" data-scroll-target="#simple-models-statsmodels"><span class="header-section-number">1.8</span> 7) Simple models (statsmodels)</a></li>
-  <li><a href="#jupyter-basics" id="toc-jupyter-basics" class="nav-link" data-scroll-target="#jupyter-basics"><span class="header-section-number">1.9</span> 8) Jupyter basics</a></li>
-  <li><a href="#reproducibility" id="toc-reproducibility" class="nav-link" data-scroll-target="#reproducibility"><span class="header-section-number">1.10</span> 9) Reproducibility</a></li>
+  <li><a href="#imports" id="toc-imports" class="nav-link" data-scroll-target="#imports">0) Imports</a></li>
+  <li><a href="#load-save-data" id="toc-load-save-data" class="nav-link" data-scroll-target="#load-save-data">1) Load / save data</a></li>
+  <li><a href="#quick-look" id="toc-quick-look" class="nav-link" data-scroll-target="#quick-look">2) Quick look</a></li>
+  <li><a href="#select-filter-transform" id="toc-select-filter-transform" class="nav-link" data-scroll-target="#select-filter-transform">3) Select / filter / transform</a></li>
+  <li><a href="#grouping-summaries" id="toc-grouping-summaries" class="nav-link" data-scroll-target="#grouping-summaries">4) Grouping &amp; summaries</a></li>
+  <li><a href="#plotting-quick" id="toc-plotting-quick" class="nav-link" data-scroll-target="#plotting-quick">5) Plotting (quick)</a></li>
+  <li><a href="#basic-stats" id="toc-basic-stats" class="nav-link" data-scroll-target="#basic-stats">6) Basic stats</a></li>
+  <li><a href="#simple-models-statsmodels" id="toc-simple-models-statsmodels" class="nav-link" data-scroll-target="#simple-models-statsmodels">7) Simple models (statsmodels)</a></li>
+  <li><a href="#jupyter-basics" id="toc-jupyter-basics" class="nav-link" data-scroll-target="#jupyter-basics">8) Jupyter basics</a></li>
+  <li><a href="#reproducibility" id="toc-reproducibility" class="nav-link" data-scroll-target="#reproducibility">9) Reproducibility</a></li>
   </ul></li>
   </ul>
-<div class="toc-actions"><ul><li><a href="https://ggkuhnle.github.io/fb2nrp-datahandling/issues/new" class="toc-action"><i class="bi bi-git"></i>Report an issue</a></li><li><a href="https://ggkuhnle.github.io/fb2nrp-datahandling/blob/main/howto_sandbox/python-cheatsheet.md" class="toc-action"><i class="bi empty"></i>View source</a></li></ul></div></nav>
+<div class="toc-actions"><ul><li><a href="https://github.com/ggkuhnle/fb2nrp-datahandling/issues/new" class="toc-action"><i class="bi bi-github"></i>Report an issue</a></li><li><a href="https://github.com/ggkuhnle/fb2nrp-datahandling/blob/main/howto_sandbox/python-cheatsheet.md" class="toc-action"><i class="bi empty"></i>View source</a></li></ul></div></nav>
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content" tabindex="-1"><header id="title-block-header" class="quarto-title-block"><h1 class="title display-7"></h1></header><div class="quarto-title-block"><div class="quarto-title-tools-only"><button type="button" class="btn code-tools-button" id="quarto-code-tools-source"><i class="bi"></i> Code</button></div></div>
@@ -219,12 +245,12 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 
 
 
-<section id="fb2nep-python-cheatsheet-colabjupyter" class="level1" data-number="1">
-<h1 data-number="1"><span class="header-section-number">1</span> FB2NEP Python Cheat‑Sheet (Colab/Jupyter)</h1>
+<section id="fb2nep-python-cheatsheet-colabjupyter" class="level1">
+<h1>FB2NEP Python Cheat‑Sheet (Colab/Jupyter)</h1>
 <p>This one‑pager covers the most common things you’ll do in FB2NEP notebooks.</p>
 <hr>
-<section id="imports" class="level2" data-number="1.1">
-<h2 data-number="1.1" class="anchored" data-anchor-id="imports"><span class="header-section-number">1.1</span> 0) Imports</h2>
+<section id="imports" class="level2">
+<h2 class="anchored" data-anchor-id="imports">0) Imports</h2>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
 <span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> pandas <span class="im">as</span> pd</span>
 <span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> matplotlib.pyplot <span class="im">as</span> plt</span>
@@ -232,27 +258,27 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a><span class="co"># Stats &amp; modelling (install if missing)</span></span>
 <span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> scipy.stats <span class="im">as</span> stats</span>
 <span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> statsmodels.api <span class="im">as</span> sm</span>
-<span id="cb1-8"><a href="#cb1-8" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> statsmodels.formula_api <span class="im">as</span> smf</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<span id="cb1-8"><a href="#cb1-8" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> statsmodels.formula.api <span class="im">as</span> smf</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <p>If a library is missing in Colab:</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb2"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="op">!</span>pip <span class="op">-</span>q install statsmodels</span>
 <span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a><span class="co"># then: Runtime → Restart runtime</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <hr>
 </section>
-<section id="load-save-data" class="level2" data-number="1.2">
-<h2 data-number="1.2" class="anchored" data-anchor-id="load-save-data"><span class="header-section-number">1.2</span> 1) Load / save data</h2>
+<section id="load-save-data" class="level2">
+<h2 class="anchored" data-anchor-id="load-save-data">1) Load / save data</h2>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb3"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="co"># CSV from local upload or Drive</span></span>
 <span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a>df <span class="op">=</span> pd.read_csv(<span class="st">"my_data.csv"</span>)</span>
 <span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb3-4"><a href="#cb3-4" aria-hidden="true" tabindex="-1"></a><span class="co"># CSV from GitHub (raw)</span></span>
-<span id="cb3-5"><a href="#cb3-5" aria-hidden="true" tabindex="-1"></a>url <span class="op">=</span> <span class="st">"https://raw.githubusercontent.com/ggkuhnke/fb2nep-eoi/main/data/synthetic/fb2nep.csv"</span></span>
+<span id="cb3-5"><a href="#cb3-5" aria-hidden="true" tabindex="-1"></a>url <span class="op">=</span> <span class="st">"https://raw.githubusercontent.com/ggkuhnle/fb2nep-epi/main/data/synthetic/fb2nep.csv"</span></span>
 <span id="cb3-6"><a href="#cb3-6" aria-hidden="true" tabindex="-1"></a>df <span class="op">=</span> pd.read_csv(url)</span>
 <span id="cb3-7"><a href="#cb3-7" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb3-8"><a href="#cb3-8" aria-hidden="true" tabindex="-1"></a><span class="co"># Save</span></span>
 <span id="cb3-9"><a href="#cb3-9" aria-hidden="true" tabindex="-1"></a>df.to_csv(<span class="st">"output.csv"</span>, index<span class="op">=</span><span class="va">False</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <hr>
 </section>
-<section id="quick-look" class="level2" data-number="1.3">
-<h2 data-number="1.3" class="anchored" data-anchor-id="quick-look"><span class="header-section-number">1.3</span> 2) Quick look</h2>
+<section id="quick-look" class="level2">
+<h2 class="anchored" data-anchor-id="quick-look">2) Quick look</h2>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb4"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a>df.head()</span>
 <span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a>df.tail()</span>
 <span id="cb4-3"><a href="#cb4-3" aria-hidden="true" tabindex="-1"></a>df.shape</span>
@@ -262,8 +288,8 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <span id="cb4-7"><a href="#cb4-7" aria-hidden="true" tabindex="-1"></a>df.isna().mean()  <span class="co"># fraction missing per column</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <hr>
 </section>
-<section id="select-filter-transform" class="level2" data-number="1.4">
-<h2 data-number="1.4" class="anchored" data-anchor-id="select-filter-transform"><span class="header-section-number">1.4</span> 3) Select / filter / transform</h2>
+<section id="select-filter-transform" class="level2">
+<h2 class="anchored" data-anchor-id="select-filter-transform">3) Select / filter / transform</h2>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb5"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Columns</span></span>
 <span id="cb5-2"><a href="#cb5-2" aria-hidden="true" tabindex="-1"></a>df[[<span class="st">"age"</span>, <span class="st">"bmi"</span>]]</span>
 <span id="cb5-3"><a href="#cb5-3" aria-hidden="true" tabindex="-1"></a></span>
@@ -280,8 +306,8 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <span id="cb5-14"><a href="#cb5-14" aria-hidden="true" tabindex="-1"></a>df <span class="op">=</span> df.sort_values([<span class="st">"age"</span>, <span class="st">"bmi"</span>], ascending<span class="op">=</span>[<span class="va">True</span>, <span class="va">False</span>])</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <hr>
 </section>
-<section id="grouping-summaries" class="level2" data-number="1.5">
-<h2 data-number="1.5" class="anchored" data-anchor-id="grouping-summaries"><span class="header-section-number">1.5</span> 4) Grouping &amp; summaries</h2>
+<section id="grouping-summaries" class="level2">
+<h2 class="anchored" data-anchor-id="grouping-summaries">4) Grouping &amp; summaries</h2>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb6"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a>df.groupby(<span class="st">"group"</span>)[<span class="st">"bmi"</span>].mean()</span>
 <span id="cb6-2"><a href="#cb6-2" aria-hidden="true" tabindex="-1"></a>df.groupby([<span class="st">"group"</span>, <span class="st">"sex"</span>])[<span class="st">"sbp"</span>].agg([<span class="st">"mean"</span>, <span class="st">"std"</span>, <span class="st">"count"</span>])</span>
 <span id="cb6-3"><a href="#cb6-3" aria-hidden="true" tabindex="-1"></a></span>
@@ -289,8 +315,8 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <span id="cb6-5"><a href="#cb6-5" aria-hidden="true" tabindex="-1"></a>pd.crosstab(df[<span class="st">"group"</span>], df[<span class="st">"sex"</span>], margins<span class="op">=</span><span class="va">True</span>, normalize<span class="op">=</span><span class="st">"index"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <hr>
 </section>
-<section id="plotting-quick" class="level2" data-number="1.6">
-<h2 data-number="1.6" class="anchored" data-anchor-id="plotting-quick"><span class="header-section-number">1.6</span> 5) Plotting (quick)</h2>
+<section id="plotting-quick" class="level2">
+<h2 class="anchored" data-anchor-id="plotting-quick">5) Plotting (quick)</h2>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb7"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a>df[<span class="st">"bmi"</span>].hist(bins<span class="op">=</span><span class="dv">20</span>)</span>
 <span id="cb7-2"><a href="#cb7-2" aria-hidden="true" tabindex="-1"></a>plt.title(<span class="st">"BMI distribution"</span>)</span>
 <span id="cb7-3"><a href="#cb7-3" aria-hidden="true" tabindex="-1"></a>plt.xlabel(<span class="st">"BMI"</span>)<span class="op">;</span> plt.ylabel(<span class="st">"Count"</span>)</span>
@@ -306,8 +332,8 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <span id="cb7-13"><a href="#cb7-13" aria-hidden="true" tabindex="-1"></a>plt.xlabel(<span class="st">"BMI"</span>)<span class="op">;</span> plt.ylabel(<span class="st">"SBP"</span>)<span class="op">;</span> plt.show()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <hr>
 </section>
-<section id="basic-stats" class="level2" data-number="1.7">
-<h2 data-number="1.7" class="anchored" data-anchor-id="basic-stats"><span class="header-section-number">1.7</span> 6) Basic stats</h2>
+<section id="basic-stats" class="level2">
+<h2 class="anchored" data-anchor-id="basic-stats">6) Basic stats</h2>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb8"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Two-sample t-test</span></span>
 <span id="cb8-2"><a href="#cb8-2" aria-hidden="true" tabindex="-1"></a>a <span class="op">=</span> df.loc[df[<span class="st">"group"</span>] <span class="op">==</span> <span class="st">"A"</span>, <span class="st">"sbp"</span>]</span>
 <span id="cb8-3"><a href="#cb8-3" aria-hidden="true" tabindex="-1"></a>b <span class="op">=</span> df.loc[df[<span class="st">"group"</span>] <span class="op">==</span> <span class="st">"B"</span>, <span class="st">"sbp"</span>]</span>
@@ -318,8 +344,8 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <span id="cb8-8"><a href="#cb8-8" aria-hidden="true" tabindex="-1"></a>stats.chi2_contingency(tab)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <hr>
 </section>
-<section id="simple-models-statsmodels" class="level2" data-number="1.8">
-<h2 data-number="1.8" class="anchored" data-anchor-id="simple-models-statsmodels"><span class="header-section-number">1.8</span> 7) Simple models (statsmodels)</h2>
+<section id="simple-models-statsmodels" class="level2">
+<h2 class="anchored" data-anchor-id="simple-models-statsmodels">7) Simple models (statsmodels)</h2>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb9"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a><span class="co"># OLS regression</span></span>
 <span id="cb9-2"><a href="#cb9-2" aria-hidden="true" tabindex="-1"></a>model <span class="op">=</span> smf.ols(<span class="st">"sbp ~ age + bmi + C(sex) + C(group)"</span>, data<span class="op">=</span>df).fit()</span>
 <span id="cb9-3"><a href="#cb9-3" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(model.summary())</span>
@@ -330,8 +356,8 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <span id="cb9-8"><a href="#cb9-8" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(logit.summary())</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <hr>
 </section>
-<section id="jupyter-basics" class="level2" data-number="1.9">
-<h2 data-number="1.9" class="anchored" data-anchor-id="jupyter-basics"><span class="header-section-number">1.9</span> 8) Jupyter basics</h2>
+<section id="jupyter-basics" class="level2">
+<h2 class="anchored" data-anchor-id="jupyter-basics">8) Jupyter basics</h2>
 <ul>
 <li>Run cell: <strong>Shift + Enter</strong></li>
 <li>Insert cell above/below: <strong>A / B</strong></li>
@@ -341,8 +367,8 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </ul>
 <hr>
 </section>
-<section id="reproducibility" class="level2" data-number="1.10">
-<h2 data-number="1.10" class="anchored" data-anchor-id="reproducibility"><span class="header-section-number">1.10</span> 9) Reproducibility</h2>
+<section id="reproducibility" class="level2">
+<h2 class="anchored" data-anchor-id="reproducibility">9) Reproducibility</h2>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb10"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb10-1"><a href="#cb10-1" aria-hidden="true" tabindex="-1"></a>SEED <span class="op">=</span> <span class="dv">11088</span></span>
 <span id="cb10-2"><a href="#cb10-2" aria-hidden="true" tabindex="-1"></a>np.random.seed(SEED)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <ul>
@@ -899,7 +925,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <span id="cb11-14"><a href="#cb11-14" aria-hidden="true" tabindex="-1"></a><span class="co"># Stats &amp; modelling (install if missing)</span></span>
 <span id="cb11-15"><a href="#cb11-15" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> scipy.stats <span class="im">as</span> stats</span>
 <span id="cb11-16"><a href="#cb11-16" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> statsmodels.api <span class="im">as</span> sm</span>
-<span id="cb11-17"><a href="#cb11-17" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> statsmodels.formula_api <span class="im">as</span> smf</span>
+<span id="cb11-17"><a href="#cb11-17" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> statsmodels.formula.api <span class="im">as</span> smf</span>
 <span id="cb11-18"><a href="#cb11-18" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
 <span id="cb11-19"><a href="#cb11-19" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb11-20"><a href="#cb11-20" aria-hidden="true" tabindex="-1"></a>If a library is missing in Colab:</span>
@@ -917,7 +943,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <span id="cb11-32"><a href="#cb11-32" aria-hidden="true" tabindex="-1"></a>df <span class="op">=</span> pd.read_csv(<span class="st">"my_data.csv"</span>)</span>
 <span id="cb11-33"><a href="#cb11-33" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb11-34"><a href="#cb11-34" aria-hidden="true" tabindex="-1"></a><span class="co"># CSV from GitHub (raw)</span></span>
-<span id="cb11-35"><a href="#cb11-35" aria-hidden="true" tabindex="-1"></a>url <span class="op">=</span> <span class="st">"https://raw.githubusercontent.com/ggkuhnke/fb2nep-eoi/main/data/synthetic/fb2nep.csv"</span></span>
+<span id="cb11-35"><a href="#cb11-35" aria-hidden="true" tabindex="-1"></a>url <span class="op">=</span> <span class="st">"https://raw.githubusercontent.com/ggkuhnle/fb2nep-epi/main/data/synthetic/fb2nep.csv"</span></span>
 <span id="cb11-36"><a href="#cb11-36" aria-hidden="true" tabindex="-1"></a>df <span class="op">=</span> pd.read_csv(url)</span>
 <span id="cb11-37"><a href="#cb11-37" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb11-38"><a href="#cb11-38" aria-hidden="true" tabindex="-1"></a><span class="co"># Save</span></span>
@@ -1046,11 +1072,11 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <footer class="footer">
   <div class="nav-footer">
     <div class="nav-footer-left">
-<p>© University of Reading 2025 · Licensed <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+<p>© University of Reading 2025–2026 · Licensed <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
 </div>   
     <div class="nav-footer-center">
       &nbsp;
-    <div class="toc-actions d-sm-block d-md-none"><ul><li><a href="https://ggkuhnle.github.io/fb2nrp-datahandling/issues/new" class="toc-action"><i class="bi bi-git"></i>Report an issue</a></li><li><a href="https://ggkuhnle.github.io/fb2nrp-datahandling/blob/main/howto_sandbox/python-cheatsheet.md" class="toc-action"><i class="bi empty"></i>View source</a></li></ul></div></div>
+    <div class="toc-actions d-sm-block d-md-none"><ul><li><a href="https://github.com/ggkuhnle/fb2nrp-datahandling/issues/new" class="toc-action"><i class="bi bi-github"></i>Report an issue</a></li><li><a href="https://github.com/ggkuhnle/fb2nrp-datahandling/blob/main/howto_sandbox/python-cheatsheet.md" class="toc-action"><i class="bi empty"></i>View source</a></li></ul></div></div>
     <div class="nav-footer-right">
 <p>Built with Quarto</p>
 </div>

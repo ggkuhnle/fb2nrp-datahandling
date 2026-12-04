@@ -9,7 +9,7 @@
 <meta name="author" content="Gunter Kuhnle">
 <meta name="dcterms.date" content="2026-12-04">
 
-<title>FB2NEP — How‑To &amp; Sandbox (Colab/Jupyter) – FB2NRP Data Handling</title>
+<title>FB2NRP — How‑To &amp; Sandbox (Colab/Jupyter) – FB2NRP Data Handling</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -152,7 +152,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item">FB2NEP — How‑To &amp; Sandbox (Colab/Jupyter)</li></ol></nav>
+        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../howto_sandbox/index.html">How-to &amp; sandbox</a></li><li class="breadcrumb-item"><a href="../howto_sandbox/index.html">FB2NRP — How‑To &amp; Sandbox (Colab/Jupyter)</a></li></ol></nav>
         <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
       <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
@@ -189,6 +189,32 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   </li>
       </ul>
   </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" aria-controls="quarto-sidebar-section-2" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-2-label">How-to &amp; sandbox</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-2" aria-labelledby="quarto-sidebar-section-2-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../howto_sandbox/index.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text">FB2NRP — How‑To &amp; Sandbox (Colab/Jupyter)</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../howto_sandbox/Introduction-Notebook.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Introduction to Colab &amp; Python (for FB2NEP)</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../howto_sandbox/Playground.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Playground (Sandbox)</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
     </ul>
     </div>
 </nav>
@@ -199,23 +225,23 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
     <h2 id="toc-title">On this page</h2>
    
   <ul>
-  <li><a href="#quick-links" id="toc-quick-links" class="nav-link active" data-scroll-target="#quick-links"><span class="header-section-number">1</span> Quick links</a></li>
-  <li><a href="#how-to-open-a-notebook-in-colab-stepbystep" id="toc-how-to-open-a-notebook-in-colab-stepbystep" class="nav-link" data-scroll-target="#how-to-open-a-notebook-in-colab-stepbystep"><span class="header-section-number">2</span> How to open a notebook in Colab (step‑by‑step)</a>
+  <li><a href="#quick-links" id="toc-quick-links" class="nav-link active" data-scroll-target="#quick-links">Quick links</a></li>
+  <li><a href="#how-to-open-a-notebook-in-colab-stepbystep" id="toc-how-to-open-a-notebook-in-colab-stepbystep" class="nav-link" data-scroll-target="#how-to-open-a-notebook-in-colab-stepbystep">How to open a notebook in Colab (step‑by‑step)</a>
   <ul class="collapse">
-  <li><a href="#useful-colab-options" id="toc-useful-colab-options" class="nav-link" data-scroll-target="#useful-colab-options"><span class="header-section-number">2.1</span> Useful Colab options</a></li>
+  <li><a href="#useful-colab-options" id="toc-useful-colab-options" class="nav-link" data-scroll-target="#useful-colab-options">Useful Colab options</a></li>
   </ul></li>
-  <li><a href="#working-locally-in-jupyter-optional" id="toc-working-locally-in-jupyter-optional" class="nav-link" data-scroll-target="#working-locally-in-jupyter-optional"><span class="header-section-number">3</span> Working locally in Jupyter (optional)</a></li>
-  <li><a href="#troubleshooting" id="toc-troubleshooting" class="nav-link" data-scroll-target="#troubleshooting"><span class="header-section-number">4</span> Troubleshooting</a></li>
-  <li><a href="#what-you-will-learn-here" id="toc-what-you-will-learn-here" class="nav-link" data-scroll-target="#what-you-will-learn-here"><span class="header-section-number">5</span> What you will learn here</a></li>
+  <li><a href="#working-locally-in-jupyter-optional" id="toc-working-locally-in-jupyter-optional" class="nav-link" data-scroll-target="#working-locally-in-jupyter-optional">Working locally in Jupyter (optional)</a></li>
+  <li><a href="#troubleshooting" id="toc-troubleshooting" class="nav-link" data-scroll-target="#troubleshooting">Troubleshooting</a></li>
+  <li><a href="#what-you-will-learn-here" id="toc-what-you-will-learn-here" class="nav-link" data-scroll-target="#what-you-will-learn-here">What you will learn here</a></li>
   </ul>
-<div class="toc-actions"><ul><li><a href="https://ggkuhnle.github.io/fb2nrp-datahandling/issues/new" class="toc-action"><i class="bi bi-git"></i>Report an issue</a></li><li><a href="https://ggkuhnle.github.io/fb2nrp-datahandling/blob/main/howto_sandbox/index.qmd" class="toc-action"><i class="bi empty"></i>View source</a></li></ul></div></nav>
+<div class="toc-actions"><ul><li><a href="https://github.com/ggkuhnle/fb2nrp-datahandling/issues/new" class="toc-action"><i class="bi bi-github"></i>Report an issue</a></li><li><a href="https://github.com/ggkuhnle/fb2nrp-datahandling/blob/main/howto_sandbox/index.qmd" class="toc-action"><i class="bi empty"></i>View source</a></li></ul></div></nav>
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content" tabindex="-1">
 
-<header id="title-block-header" class="quarto-title-block default">
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../howto_sandbox/index.html">How-to &amp; sandbox</a></li><li class="breadcrumb-item"><a href="../howto_sandbox/index.html">FB2NRP — How‑To &amp; Sandbox (Colab/Jupyter)</a></li></ol></nav>
 <div class="quarto-title">
-<div class="quarto-title-block"><div><h1 class="title">FB2NEP — How‑To &amp; Sandbox (Colab/Jupyter)</h1><button type="button" class="btn code-tools-button" id="quarto-code-tools-source"><i class="bi"></i> Code</button></div></div>
+<div class="quarto-title-block"><div><h1 class="title">FB2NRP — How‑To &amp; Sandbox (Colab/Jupyter)</h1><button type="button" class="btn code-tools-button" id="quarto-code-tools-source"><i class="bi"></i> Code</button></div></div>
 </div>
 
 
@@ -247,19 +273,19 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <blockquote class="blockquote">
 <p>This page shows you how to open and use the module notebooks in <strong>Google&nbsp;Colab</strong> (or locally in Jupyter). It includes direct links and easy to understand guidance. If you have never used Python before, you are in the right place.</p>
 </blockquote>
-<section id="quick-links" class="level2" data-number="1">
-<h2 data-number="1" class="anchored" data-anchor-id="quick-links"><span class="header-section-number">1</span> Quick links</h2>
+<section id="quick-links" class="level2">
+<h2 class="anchored" data-anchor-id="quick-links">Quick links</h2>
 <p><strong>Open the notebooks directly in Colab:</strong></p>
 <ul>
 <li><p><strong>Introduction Notebook</strong><br>
-<a href="https://colab.research.google.com/github/ggkuhnle/fb2nep-epi/blob/main/howto_sandbox/Introduction-Notebook.ipynb"><img src="https://colab.research.google.com/assets/colab-badge.svg" class="img-fluid" alt="Open In Colab"></a> · <a href="https://github.com/ggkuhnle/fb2nep-epi/blob/main/howto_sandbox/Introduction-Notebook.ipynb">View on GitHub</a></p></li>
+<a href="https://colab.research.google.com/github/ggkuhnle/fb2nrp-datahandling/blob/main/howto_sandbox/Introduction-Notebook.ipynb"><img src="https://colab.research.google.com/assets/colab-badge.svg" class="img-fluid" alt="Open In Colab"></a> · <a href="https://github.com/ggkuhnle/fb2nrp-datahandling/blob/main/howto_sandbox/Introduction-Notebook.ipynb">View on GitHub</a></p></li>
 <li><p><strong>Playground (Sandbox)</strong><br>
-<a href="https://colab.research.google.com/github/ggkuhnle/fb2nep-epi/blob/main/howto_sandbox/Playground.ipynb"><img src="https://colab.research.google.com/assets/colab-badge.svg" class="img-fluid" alt="Open In Colab"></a> · <a href="https://github.com/ggkuhnle/fb2nep-epi/blob/main/howto_sandbox/Playground.ipynb">View on GitHub</a></p></li>
+<a href="https://colab.research.google.com/github/ggkuhnle/fb2nrp-datahandling/blob/main/howto_sandbox/Playground.ipynb"><img src="https://colab.research.google.com/assets/colab-badge.svg" class="img-fluid" alt="Open In Colab"></a> · <a href="https://github.com/ggkuhnle/fb2nrp-datahandling/blob/main/howto_sandbox/Playground.ipynb">View on GitHub</a></p></li>
 </ul>
 <p><strong>Printable cheat‑sheet:</strong><br>
 - <a href="../howto_sandbox/python-cheatsheet.html">python‑cheatsheet.md</a> (open “Raw”, then save/print)</p>
 <blockquote class="blockquote">
-<p>If you <strong>fork</strong> or use a different repository, update the links by replacing <code>ggkuhnle/fb2nep-epi</code> with your repo slug.</p>
+<p>If you <strong>fork</strong> or use a different repository, update the links by replacing <code>ggkuhnle/fb2nrp-datahandling</code> with your repo slug.</p>
 </blockquote>
 <details>
 <summary>
@@ -268,18 +294,18 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <p>A <strong>fork</strong> is <strong>your own copy</strong> of someone else’s GitHub repository under <strong>your GitHub account</strong>.<br>
 You can change it freely <strong>without affecting the original</strong>. Your fork can still receive updates from the original (“upstream”).</p>
 <p><strong>Why fork?</strong> - You want your <strong>own version</strong> of the materials. - You don’t have write permission on the original repo. - You plan to customise and maybe propose changes back later (via pull requests).</p>
-<p><strong>How to fork (GitHub web):</strong> 1. Open the original repo (e.g.&nbsp;<code>https://github.com/ggkuhnle/fb2nep-epi</code>). 2. Click <strong>Fork</strong> (top-right) → choose your account → <strong>Create fork</strong>. 3. You now have <code>https://github.com/&lt;YOUR-USER&gt;/&lt;YOUR-REPO&gt;</code>.</p>
+<p><strong>How to fork (GitHub web):</strong> 1. Open the original repo (e.g.&nbsp;<code>https://github.com/ggkuhnle/fb2nrp-datahandling</code>). 2. Click <strong>Fork</strong> (top-right) → choose your account → <strong>Create fork</strong>. 3. You now have <code>https://github.com/&lt;YOUR-USER&gt;/&lt;YOUR-REPO&gt;</code>.</p>
 <p><strong>Update links after forking</strong> Replace the <code>owner/repo</code> part with your fork’s <strong>repo slug</strong>: - GitHub view:<br>
 <code>https://github.com/&lt;YOUR-USER&gt;/&lt;YOUR-REPO&gt;/blob/main/path/to/notebook.ipynb</code> - Colab badge:<br>
 <code>https://colab.research.google.com/github/&lt;YOUR-USER&gt;/&lt;YOUR-REPO&gt;/blob/main/path/to/notebook.ipynb</code></p>
 <p><strong>Fork vs.&nbsp;clone vs.&nbsp;branch (quick)</strong> - <strong>Fork:</strong> makes <strong>your own repo</strong> on GitHub. - <strong>Clone:</strong> makes a <strong>local copy</strong> on your computer. - <strong>Branch:</strong> a <strong>line of development</strong> inside one repo (yours or the original).</p>
 <strong>Keeping your fork up-to-date</strong> - On GitHub: open your fork and click <strong>Sync fork</strong> / <strong>Fetch upstream</strong>. - With Git (advanced):<br>
-```bash git remote add upstream https://github.com/ggkuhnle/fb2nep-epi.git git fetch upstream git checkout main git merge upstream/main git push
+<code>bash   git remote add upstream https://github.com/ggkuhnle/fb2nrp-datahandling.git   git fetch upstream   git checkout main   git merge upstream/main   git push</code>
 </details>
 <hr>
 </section>
-<section id="how-to-open-a-notebook-in-colab-stepbystep" class="level2" data-number="2">
-<h2 data-number="2" class="anchored" data-anchor-id="how-to-open-a-notebook-in-colab-stepbystep"><span class="header-section-number">2</span> How to open a notebook in Colab (step‑by‑step)</h2>
+<section id="how-to-open-a-notebook-in-colab-stepbystep" class="level2">
+<h2 class="anchored" data-anchor-id="how-to-open-a-notebook-in-colab-stepbystep">How to open a notebook in Colab (step‑by‑step)</h2>
 <blockquote class="blockquote">
 <p>What is <strong>Colab</strong>? Colab is a hosted Jupyter Notebook service that requires no setup to use and provides free access to computing resources, including GPUs and TPUs. Colab is especially well suited to machine learning, data science, and education.</p>
 </blockquote>
@@ -306,8 +332,8 @@ You can change it freely <strong>without affecting the original</strong>. Your f
 </li>
 <li>To <strong>save your own editable copy</strong>, go to <strong>File → Save a copy in Drive</strong>. You now have a personal copy you can edit freely.</li>
 </ol>
-<section id="useful-colab-options" class="level3" data-number="2.1">
-<h3 data-number="2.1" class="anchored" data-anchor-id="useful-colab-options"><span class="header-section-number">2.1</span> Useful Colab options</h3>
+<section id="useful-colab-options" class="level3">
+<h3 class="anchored" data-anchor-id="useful-colab-options">Useful Colab options</h3>
 <ul>
 <li><strong>Runtime → Restart runtime</strong> resets the session if things get stuck.<br>
 </li>
@@ -318,15 +344,15 @@ You can change it freely <strong>without affecting the original</strong>. Your f
 <hr>
 </section>
 </section>
-<section id="working-locally-in-jupyter-optional" class="level2" data-number="3">
-<h2 data-number="3" class="anchored" data-anchor-id="working-locally-in-jupyter-optional"><span class="header-section-number">3</span> Working locally in Jupyter (optional)</h2>
+<section id="working-locally-in-jupyter-optional" class="level2">
+<h2 class="anchored" data-anchor-id="working-locally-in-jupyter-optional">Working locally in Jupyter (optional)</h2>
 <p>If you prefer local execution: 1. Install <strong>Anaconda</strong> or <strong>Miniconda</strong>, then open <strong>Jupyter&nbsp;Lab</strong>.<br>
 2. Download the <code>.ipynb</code> files from GitHub and open them in Jupyter&nbsp;Lab.<br>
 3. Run cells with <strong>Shift&nbsp;+&nbsp;Enter</strong> as in Colab.</p>
 <hr>
 </section>
-<section id="troubleshooting" class="level2" data-number="4">
-<h2 data-number="4" class="anchored" data-anchor-id="troubleshooting"><span class="header-section-number">4</span> Troubleshooting</h2>
+<section id="troubleshooting" class="level2">
+<h2 class="anchored" data-anchor-id="troubleshooting">Troubleshooting</h2>
 <ul>
 <li><strong>ModuleNotFoundError</strong> (e.g.&nbsp;<code>statsmodels</code>): run the cell that starts with <code>!pip install ...</code>, then <strong>Runtime → Restart runtime</strong>, and re‑run the code.<br>
 </li>
@@ -336,14 +362,14 @@ You can change it freely <strong>without affecting the original</strong>. Your f
 </ul>
 <hr>
 </section>
-<section id="what-you-will-learn-here" class="level2" data-number="5">
-<h2 data-number="5" class="anchored" data-anchor-id="what-you-will-learn-here"><span class="header-section-number">5</span> What you will learn here</h2>
+<section id="what-you-will-learn-here" class="level2">
+<h2 class="anchored" data-anchor-id="what-you-will-learn-here">What you will learn here</h2>
 <ul>
 <li>How to run Python cells safely in the cloud (Colab).<br>
 </li>
 <li>How to make small edits and immediately see their effect.<br>
 </li>
-<li>How to generate simple synthetic data and make basic plots &amp; analyses you’ll reuse in FB2NEP.</li>
+<li>How to generate simple synthetic data and make basic plots &amp; analyses you’ll reuse in FB2NRP.</li>
 </ul>
 <p>Now jump into the <strong>Introduction Notebook</strong> first, then play in the <strong>Playground</strong>.</p>
 
@@ -881,7 +907,7 @@ You can change it freely <strong>without affecting the original</strong>. Your f
   window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
   </script><div class="modal fade" id="quarto-embedded-source-code-modal" tabindex="-1" aria-labelledby="quarto-embedded-source-code-modal-label" aria-hidden="true"><div class="modal-dialog modal-dialog-scrollable"><div class="modal-content"><div class="modal-header"><h5 class="modal-title" id="quarto-embedded-source-code-modal-label">Source Code</h5><button class="btn-close" data-bs-dismiss="modal"></button></div><div class="modal-body"><div class="">
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1" data-shortcodes="false"><pre class="sourceCode markdown code-with-copy"><code class="sourceCode markdown"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="co">---</span></span>
-<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="an">title:</span><span class="co"> "FB2NEP — How‑To &amp; Sandbox (Colab/Jupyter)"</span></span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="an">title:</span><span class="co"> "FB2NRP — How‑To &amp; Sandbox (Colab/Jupyter)"</span></span>
 <span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="an">format:</span></span>
 <span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a><span class="co">  html:</span></span>
 <span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a><span class="co">    toc: true</span></span>
@@ -902,15 +928,15 @@ You can change it freely <strong>without affecting the original</strong>. Your f
 <span id="cb1-20"><a href="#cb1-20" aria-hidden="true" tabindex="-1"></a>**Open the notebooks directly in Colab:**</span>
 <span id="cb1-21"><a href="#cb1-21" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb1-22"><a href="#cb1-22" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span>**Introduction Notebook**  </span>
-<span id="cb1-23"><a href="#cb1-23" aria-hidden="true" tabindex="-1"></a>  <span class="co">[</span><span class="al">![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)</span><span class="co">](https://colab.research.google.com/github/ggkuhnle/fb2nep-epi/blob/main/howto_sandbox/Introduction-Notebook.ipynb)</span> · <span class="co">[</span><span class="ot">View on GitHub</span><span class="co">](https://github.com/ggkuhnle/fb2nep-epi/blob/main/howto_sandbox/Introduction-Notebook.ipynb)</span></span>
+<span id="cb1-23"><a href="#cb1-23" aria-hidden="true" tabindex="-1"></a>  <span class="co">[</span><span class="al">![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)</span><span class="co">](https://colab.research.google.com/github/ggkuhnle/fb2nrp-datahandling/blob/main/howto_sandbox/Introduction-Notebook.ipynb)</span> · <span class="co">[</span><span class="ot">View on GitHub</span><span class="co">](https://github.com/ggkuhnle/fb2nrp-datahandling/blob/main/howto_sandbox/Introduction-Notebook.ipynb)</span></span>
 <span id="cb1-24"><a href="#cb1-24" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb1-25"><a href="#cb1-25" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span>**Playground (Sandbox)**  </span>
-<span id="cb1-26"><a href="#cb1-26" aria-hidden="true" tabindex="-1"></a>  <span class="co">[</span><span class="al">![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)</span><span class="co">](https://colab.research.google.com/github/ggkuhnle/fb2nep-epi/blob/main/howto_sandbox/Playground.ipynb)</span> · <span class="co">[</span><span class="ot">View on GitHub</span><span class="co">](https://github.com/ggkuhnle/fb2nep-epi/blob/main/howto_sandbox/Playground.ipynb)</span></span>
+<span id="cb1-26"><a href="#cb1-26" aria-hidden="true" tabindex="-1"></a>  <span class="co">[</span><span class="al">![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)</span><span class="co">](https://colab.research.google.com/github/ggkuhnle/fb2nrp-datahandling/blob/main/howto_sandbox/Playground.ipynb)</span> · <span class="co">[</span><span class="ot">View on GitHub</span><span class="co">](https://github.com/ggkuhnle/fb2nrp-datahandling/blob/main/howto_sandbox/Playground.ipynb)</span></span>
 <span id="cb1-27"><a href="#cb1-27" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb1-28"><a href="#cb1-28" aria-hidden="true" tabindex="-1"></a>**Printable cheat‑sheet:**  </span>
 <span id="cb1-29"><a href="#cb1-29" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span><span class="co">[</span><span class="ot">python‑cheatsheet.md</span><span class="co">](python-cheatsheet.md)</span> (open “Raw”, then save/print)</span>
 <span id="cb1-30"><a href="#cb1-30" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-31"><a href="#cb1-31" aria-hidden="true" tabindex="-1"></a><span class="at">&gt; If you **fork** or use a different repository, update the links by replacing </span><span class="in">`ggkuhnle/fb2nep-epi`</span><span class="at"> with your repo slug.</span></span>
+<span id="cb1-31"><a href="#cb1-31" aria-hidden="true" tabindex="-1"></a><span class="at">&gt; If you **fork** or use a different repository, update the links by replacing </span><span class="in">`ggkuhnle/fb2nrp-datahandling`</span><span class="at"> with your repo slug.</span></span>
 <span id="cb1-32"><a href="#cb1-32" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb1-33"><a href="#cb1-33" aria-hidden="true" tabindex="-1"></a><span class="dt">&lt;</span><span class="kw">details</span><span class="dt">&gt;</span></span>
 <span id="cb1-34"><a href="#cb1-34" aria-hidden="true" tabindex="-1"></a><span class="dt">&lt;</span><span class="kw">summary</span><span class="dt">&gt;&lt;</span><span class="kw">strong</span><span class="dt">&gt;</span>What does “fork” mean on GitHub?<span class="dt">&lt;/</span><span class="kw">strong</span><span class="dt">&gt;&lt;/</span><span class="kw">summary</span><span class="dt">&gt;</span></span>
@@ -924,7 +950,7 @@ You can change it freely <strong>without affecting the original</strong>. Your f
 <span id="cb1-42"><a href="#cb1-42" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span>You plan to customise and maybe propose changes back later (via pull requests).</span>
 <span id="cb1-43"><a href="#cb1-43" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb1-44"><a href="#cb1-44" aria-hidden="true" tabindex="-1"></a>**How to fork (GitHub web):**</span>
-<span id="cb1-45"><a href="#cb1-45" aria-hidden="true" tabindex="-1"></a><span class="ss">1. </span>Open the original repo (e.g. <span class="in">`https://github.com/ggkuhnle/fb2nep-epi`</span>).</span>
+<span id="cb1-45"><a href="#cb1-45" aria-hidden="true" tabindex="-1"></a><span class="ss">1. </span>Open the original repo (e.g. <span class="in">`https://github.com/ggkuhnle/fb2nrp-datahandling`</span>).</span>
 <span id="cb1-46"><a href="#cb1-46" aria-hidden="true" tabindex="-1"></a><span class="ss">2. </span>Click **Fork** (top-right) → choose your account → **Create fork**.</span>
 <span id="cb1-47"><a href="#cb1-47" aria-hidden="true" tabindex="-1"></a><span class="ss">3. </span>You now have <span class="in">`https://github.com/&lt;YOUR-USER&gt;/&lt;YOUR-REPO&gt;`</span>.</span>
 <span id="cb1-48"><a href="#cb1-48" aria-hidden="true" tabindex="-1"></a></span>
@@ -944,71 +970,72 @@ You can change it freely <strong>without affecting the original</strong>. Your f
 <span id="cb1-62"><a href="#cb1-62" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span>On GitHub: open your fork and click **Sync fork** / **Fetch upstream**.</span>
 <span id="cb1-63"><a href="#cb1-63" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span>With Git (advanced):  </span>
 <span id="cb1-64"><a href="#cb1-64" aria-hidden="true" tabindex="-1"></a>  <span class="in">```bash</span></span>
-<span id="cb1-65"><a href="#cb1-65" aria-hidden="true" tabindex="-1"></a>  <span class="fu">git</span> remote add upstream https://github.com/ggkuhnle/fb2nep-epi.git</span>
+<span id="cb1-65"><a href="#cb1-65" aria-hidden="true" tabindex="-1"></a>  <span class="fu">git</span> remote add upstream https://github.com/ggkuhnle/fb2nrp-datahandling.git</span>
 <span id="cb1-66"><a href="#cb1-66" aria-hidden="true" tabindex="-1"></a>  <span class="fu">git</span> fetch upstream</span>
 <span id="cb1-67"><a href="#cb1-67" aria-hidden="true" tabindex="-1"></a>  <span class="fu">git</span> checkout main</span>
 <span id="cb1-68"><a href="#cb1-68" aria-hidden="true" tabindex="-1"></a>  <span class="fu">git</span> merge upstream/main</span>
 <span id="cb1-69"><a href="#cb1-69" aria-hidden="true" tabindex="-1"></a>  <span class="fu">git</span> push</span>
-<span id="cb1-70"><a href="#cb1-70" aria-hidden="true" tabindex="-1"></a><span class="op">&lt;</span>/details<span class="op">&gt;</span></span>
-<span id="cb1-71"><a href="#cb1-71" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-72"><a href="#cb1-72" aria-hidden="true" tabindex="-1"></a><span class="ex">---</span></span>
-<span id="cb1-73"><a href="#cb1-73" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-74"><a href="#cb1-74" aria-hidden="true" tabindex="-1"></a><span class="co">## How to open a notebook in Colab (step‑by‑step)</span></span>
-<span id="cb1-75"><a href="#cb1-75" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-76"><a href="#cb1-76" aria-hidden="true" tabindex="-1"></a><span class="op">&gt;</span> What <span class="ex">is</span> <span class="pp">**</span>Colab<span class="pp">**?</span> Colab is a hosted Jupyter Notebook service that requires no setup to use and provides free access to computing resources, including GPUs and TPUs. Colab is especially well suited to machine learning, data science, and education.</span>
-<span id="cb1-77"><a href="#cb1-77" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-78"><a href="#cb1-78" aria-hidden="true" tabindex="-1"></a><span class="op">&gt;</span> Right-clicking <span class="ex">will</span> open <span class="pp">**</span>Colab<span class="pp">**</span> in a new browser window.</span>
-<span id="cb1-79"><a href="#cb1-79" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-80"><a href="#cb1-80" aria-hidden="true" tabindex="-1"></a><span class="ex">1.</span> Click an <span class="pp">**</span>Open in Colab<span class="pp">**</span> button above. Colab will load the notebook from GitHub. </span>
-<span id="cb1-81"><a href="#cb1-81" aria-hidden="true" tabindex="-1"></a><span class="ex">2.</span> At the top‑right, click <span class="pp">**</span>Connect<span class="pp">**</span> if it isn’t already connected. This starts a fresh, temporary Python session <span class="er">(</span><span class="ex">a</span> “runtime”<span class="kw">)</span><span class="bu">.</span>  </span>
-<span id="cb1-82"><a href="#cb1-82" aria-hidden="true" tabindex="-1"></a><span class="ex">3.</span> You may see a warning like <span class="pp">**</span>“This notebook was not authored by Google.”<span class="pp">**</span>  </span>
-<span id="cb1-83"><a href="#cb1-83" aria-hidden="true" tabindex="-1"></a>   <span class="ex">-</span> Click <span class="pp">**</span>Run anyway<span class="pp">**</span>. Our notebooks are plain text and safe to run.  </span>
-<span id="cb1-84"><a href="#cb1-84" aria-hidden="true" tabindex="-1"></a><span class="ex">4.</span> You might also see <span class="pp">**</span>“Warning: This notebook requires permissions to run.”<span class="pp">**</span>  </span>
-<span id="cb1-85"><a href="#cb1-85" aria-hidden="true" tabindex="-1"></a>   <span class="ex">-</span> Click <span class="pp">**</span>Run anyway<span class="pp">**</span>. Colab sandboxes code<span class="kw">;</span> <span class="ex">nothing</span> runs on your computer.  </span>
-<span id="cb1-86"><a href="#cb1-86" aria-hidden="true" tabindex="-1"></a><span class="ex">5.</span> To <span class="pp">**</span>run a cell<span class="pp">**</span>, click the small ▶ button on its left, or press <span class="pp">**</span>Shift&nbsp;+&nbsp;Enter<span class="pp">**</span>.  </span>
-<span id="cb1-87"><a href="#cb1-87" aria-hidden="true" tabindex="-1"></a><span class="ex">6.</span> To <span class="pp">**</span>run every cell from top to bottom<span class="pp">**</span>, go to <span class="pp">**</span>Runtime → Run all<span class="pp">**</span>.  </span>
-<span id="cb1-88"><a href="#cb1-88" aria-hidden="true" tabindex="-1"></a><span class="ex">7.</span> To <span class="pp">**</span>save your own editable copy<span class="pp">**</span>, go to <span class="pp">**</span>File → Save a copy in Drive<span class="pp">**</span>. You now have a personal copy you can edit freely.</span>
-<span id="cb1-89"><a href="#cb1-89" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-90"><a href="#cb1-90" aria-hidden="true" tabindex="-1"></a><span class="co">### Useful Colab options</span></span>
-<span id="cb1-91"><a href="#cb1-91" aria-hidden="true" tabindex="-1"></a><span class="ex">-</span> <span class="pp">**</span>Runtime → Restart runtime<span class="pp">**</span> resets the session if things get stuck.  </span>
-<span id="cb1-92"><a href="#cb1-92" aria-hidden="true" tabindex="-1"></a><span class="ex">-</span> <span class="pp">**</span>Runtime → Change runtime type<span class="pp">**</span> <span class="er">(</span><span class="ex">we</span> use Python&nbsp;3<span class="kw">;</span> <span class="ex">**no</span> GPU needed<span class="pp">**</span><span class="kw">)</span><span class="bu">.</span>  </span>
-<span id="cb1-93"><a href="#cb1-93" aria-hidden="true" tabindex="-1"></a><span class="ex">-</span> <span class="pp">**</span>File → Download<span class="pp">**</span> lets you save the executed notebook as <span class="kw">`</span><span class="ex">.ipynb</span><span class="kw">`</span> or PDF.</span>
-<span id="cb1-94"><a href="#cb1-94" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-95"><a href="#cb1-95" aria-hidden="true" tabindex="-1"></a><span class="ex">---</span></span>
-<span id="cb1-96"><a href="#cb1-96" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-97"><a href="#cb1-97" aria-hidden="true" tabindex="-1"></a><span class="co">## Working locally in Jupyter (optional)</span></span>
-<span id="cb1-98"><a href="#cb1-98" aria-hidden="true" tabindex="-1"></a><span class="ex">If</span> you prefer local execution:</span>
-<span id="cb1-99"><a href="#cb1-99" aria-hidden="true" tabindex="-1"></a><span class="ex">1.</span> Install <span class="pp">**</span>Anaconda<span class="pp">**</span> or <span class="pp">**</span>Miniconda<span class="pp">**</span>, then open <span class="pp">**</span>Jupyter&nbsp;Lab<span class="pp">**</span>.  </span>
-<span id="cb1-100"><a href="#cb1-100" aria-hidden="true" tabindex="-1"></a><span class="ex">2.</span> Download the <span class="kw">`</span><span class="ex">.ipynb</span><span class="kw">`</span> files from GitHub and open them in Jupyter&nbsp;Lab.  </span>
-<span id="cb1-101"><a href="#cb1-101" aria-hidden="true" tabindex="-1"></a><span class="ex">3.</span> Run cells with <span class="pp">**</span>Shift&nbsp;+&nbsp;Enter<span class="pp">**</span> as in Colab.</span>
-<span id="cb1-102"><a href="#cb1-102" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-103"><a href="#cb1-103" aria-hidden="true" tabindex="-1"></a><span class="ex">---</span></span>
-<span id="cb1-104"><a href="#cb1-104" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-105"><a href="#cb1-105" aria-hidden="true" tabindex="-1"></a><span class="co">## Troubleshooting</span></span>
-<span id="cb1-106"><a href="#cb1-106" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-107"><a href="#cb1-107" aria-hidden="true" tabindex="-1"></a><span class="ex">-</span> <span class="pp">**</span>ModuleNotFoundError<span class="pp">**</span> <span class="er">(</span><span class="ex">e.g.</span> <span class="kw">`</span><span class="ex">statsmodels</span><span class="kw">`)</span><span class="bu">:</span> run the cell that starts with <span class="kw">`</span><span class="ex">!pip</span> install ...<span class="kw">`</span>, then <span class="pp">**</span>Runtime → Restart runtime<span class="pp">**</span>, and re‑run the code.  </span>
-<span id="cb1-108"><a href="#cb1-108" aria-hidden="true" tabindex="-1"></a><span class="ex">-</span> <span class="pp">**</span>Kernel crashed / out of memory<span class="pp">**</span>: restart the runtime. Don’t open huge datasets in this sandbox.  </span>
-<span id="cb1-109"><a href="#cb1-109" aria-hidden="true" tabindex="-1"></a><span class="ex">-</span> <span class="pp">**</span>Long‑running cells<span class="pp">**</span>: click the stop icon <span class="er">(</span><span class="ex">■</span><span class="kw">)</span> <span class="ex">next</span> to the cell number, or <span class="pp">**</span>Runtime → Interrupt execution<span class="pp">**</span>.</span>
-<span id="cb1-110"><a href="#cb1-110" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-111"><a href="#cb1-111" aria-hidden="true" tabindex="-1"></a><span class="ex">---</span></span>
-<span id="cb1-112"><a href="#cb1-112" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-113"><a href="#cb1-113" aria-hidden="true" tabindex="-1"></a><span class="co">## What you will learn here</span></span>
-<span id="cb1-114"><a href="#cb1-114" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-115"><a href="#cb1-115" aria-hidden="true" tabindex="-1"></a><span class="ex">-</span> How to run Python cells safely in the cloud <span class="er">(</span><span class="ex">Colab</span><span class="kw">)</span><span class="bu">.</span>  </span>
-<span id="cb1-116"><a href="#cb1-116" aria-hidden="true" tabindex="-1"></a><span class="ex">-</span> How to make small edits and immediately see their effect.  </span>
-<span id="cb1-117"><a href="#cb1-117" aria-hidden="true" tabindex="-1"></a><span class="ex">-</span> How to generate simple synthetic data and make basic plots <span class="kw">&amp;</span> <span class="ex">analyses</span> you’ll reuse in FB2NEP.</span>
-<span id="cb1-118"><a href="#cb1-118" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-119"><a href="#cb1-119" aria-hidden="true" tabindex="-1"></a><span class="ex">Now</span> jump into the <span class="pp">**</span>Introduction Notebook<span class="pp">**</span> first, then play in the <span class="pp">**</span>Playground<span class="pp">**</span>.</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button" data-in-quarto-modal=""><i class="bi"></i></button></div>
+<span id="cb1-70"><a href="#cb1-70" aria-hidden="true" tabindex="-1"></a>  <span class="in">```</span></span>
+<span id="cb1-71"><a href="#cb1-71" aria-hidden="true" tabindex="-1"></a><span class="dt">&lt;/</span><span class="kw">details</span><span class="dt">&gt;</span></span>
+<span id="cb1-72"><a href="#cb1-72" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-73"><a href="#cb1-73" aria-hidden="true" tabindex="-1"></a>---</span>
+<span id="cb1-74"><a href="#cb1-74" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-75"><a href="#cb1-75" aria-hidden="true" tabindex="-1"></a><span class="fu">## How to open a notebook in Colab (step‑by‑step)</span></span>
+<span id="cb1-76"><a href="#cb1-76" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-77"><a href="#cb1-77" aria-hidden="true" tabindex="-1"></a><span class="at">&gt; What is **Colab**? Colab is a hosted Jupyter Notebook service that requires no setup to use and provides free access to computing resources, including GPUs and TPUs. Colab is especially well suited to machine learning, data science, and education.</span></span>
+<span id="cb1-78"><a href="#cb1-78" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-79"><a href="#cb1-79" aria-hidden="true" tabindex="-1"></a><span class="at">&gt; Right-clicking will open **Colab** in a new browser window.</span></span>
+<span id="cb1-80"><a href="#cb1-80" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-81"><a href="#cb1-81" aria-hidden="true" tabindex="-1"></a><span class="ss">1. </span>Click an **Open in Colab** button above. Colab will load the notebook from GitHub. </span>
+<span id="cb1-82"><a href="#cb1-82" aria-hidden="true" tabindex="-1"></a><span class="ss">2. </span>At the top‑right, click **Connect** if it isn’t already connected. This starts a fresh, temporary Python session (a “runtime”).  </span>
+<span id="cb1-83"><a href="#cb1-83" aria-hidden="true" tabindex="-1"></a><span class="ss">3. </span>You may see a warning like **“This notebook was not authored by Google.”**  </span>
+<span id="cb1-84"><a href="#cb1-84" aria-hidden="true" tabindex="-1"></a><span class="ss">   - </span>Click **Run anyway**. Our notebooks are plain text and safe to run.  </span>
+<span id="cb1-85"><a href="#cb1-85" aria-hidden="true" tabindex="-1"></a><span class="ss">4. </span>You might also see **“Warning: This notebook requires permissions to run.”**  </span>
+<span id="cb1-86"><a href="#cb1-86" aria-hidden="true" tabindex="-1"></a><span class="ss">   - </span>Click **Run anyway**. Colab sandboxes code; nothing runs on your computer.  </span>
+<span id="cb1-87"><a href="#cb1-87" aria-hidden="true" tabindex="-1"></a><span class="ss">5. </span>To **run a cell**, click the small ▶ button on its left, or press **Shift&nbsp;+&nbsp;Enter**.  </span>
+<span id="cb1-88"><a href="#cb1-88" aria-hidden="true" tabindex="-1"></a><span class="ss">6. </span>To **run every cell from top to bottom**, go to **Runtime → Run all**.  </span>
+<span id="cb1-89"><a href="#cb1-89" aria-hidden="true" tabindex="-1"></a><span class="ss">7. </span>To **save your own editable copy**, go to **File → Save a copy in Drive**. You now have a personal copy you can edit freely.</span>
+<span id="cb1-90"><a href="#cb1-90" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-91"><a href="#cb1-91" aria-hidden="true" tabindex="-1"></a><span class="fu">### Useful Colab options</span></span>
+<span id="cb1-92"><a href="#cb1-92" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span>**Runtime → Restart runtime** resets the session if things get stuck.  </span>
+<span id="cb1-93"><a href="#cb1-93" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span>**Runtime → Change runtime type** (we use Python&nbsp;3; **no GPU needed**).  </span>
+<span id="cb1-94"><a href="#cb1-94" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span>**File → Download** lets you save the executed notebook as <span class="in">`.ipynb`</span> or PDF.</span>
+<span id="cb1-95"><a href="#cb1-95" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-96"><a href="#cb1-96" aria-hidden="true" tabindex="-1"></a>---</span>
+<span id="cb1-97"><a href="#cb1-97" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-98"><a href="#cb1-98" aria-hidden="true" tabindex="-1"></a><span class="fu">## Working locally in Jupyter (optional)</span></span>
+<span id="cb1-99"><a href="#cb1-99" aria-hidden="true" tabindex="-1"></a>If you prefer local execution:</span>
+<span id="cb1-100"><a href="#cb1-100" aria-hidden="true" tabindex="-1"></a><span class="ss">1. </span>Install **Anaconda** or **Miniconda**, then open **Jupyter&nbsp;Lab**.  </span>
+<span id="cb1-101"><a href="#cb1-101" aria-hidden="true" tabindex="-1"></a><span class="ss">2. </span>Download the <span class="in">`.ipynb`</span> files from GitHub and open them in Jupyter&nbsp;Lab.  </span>
+<span id="cb1-102"><a href="#cb1-102" aria-hidden="true" tabindex="-1"></a><span class="ss">3. </span>Run cells with **Shift&nbsp;+&nbsp;Enter** as in Colab.</span>
+<span id="cb1-103"><a href="#cb1-103" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-104"><a href="#cb1-104" aria-hidden="true" tabindex="-1"></a>---</span>
+<span id="cb1-105"><a href="#cb1-105" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-106"><a href="#cb1-106" aria-hidden="true" tabindex="-1"></a><span class="fu">## Troubleshooting</span></span>
+<span id="cb1-107"><a href="#cb1-107" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-108"><a href="#cb1-108" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span>**ModuleNotFoundError** (e.g. `statsmodels`): run the cell that starts with `!pip install ...`, then **Runtime → Restart runtime**, and re‑run the code.  </span>
+<span id="cb1-109"><a href="#cb1-109" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span>**Kernel crashed / out of memory**: restart the runtime. Don’t open huge datasets in this sandbox.  </span>
+<span id="cb1-110"><a href="#cb1-110" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span>**Long‑running cells**: click the stop icon (■) next to the cell number, or **Runtime → Interrupt execution**.</span>
+<span id="cb1-111"><a href="#cb1-111" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-112"><a href="#cb1-112" aria-hidden="true" tabindex="-1"></a>---</span>
+<span id="cb1-113"><a href="#cb1-113" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-114"><a href="#cb1-114" aria-hidden="true" tabindex="-1"></a><span class="fu">## What you will learn here</span></span>
+<span id="cb1-115"><a href="#cb1-115" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-116"><a href="#cb1-116" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span>How to run Python cells safely in the cloud (Colab).  </span>
+<span id="cb1-117"><a href="#cb1-117" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span>How to make small edits and immediately see their effect.  </span>
+<span id="cb1-118"><a href="#cb1-118" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span>How to generate simple synthetic data and make basic plots &amp; analyses you’ll reuse in FB2NRP.</span>
+<span id="cb1-119"><a href="#cb1-119" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-120"><a href="#cb1-120" aria-hidden="true" tabindex="-1"></a>Now jump into the **Introduction Notebook** first, then play in the **Playground**.</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button" data-in-quarto-modal=""><i class="bi"></i></button></div>
 </div></div></div></div></div>
 </div> <!-- /content -->
 <footer class="footer">
   <div class="nav-footer">
     <div class="nav-footer-left">
-<p>© University of Reading 2025 · Licensed <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+<p>© University of Reading 2025–2026 · Licensed <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
 </div>   
     <div class="nav-footer-center">
       &nbsp;
-    <div class="toc-actions d-sm-block d-md-none"><ul><li><a href="https://ggkuhnle.github.io/fb2nrp-datahandling/issues/new" class="toc-action"><i class="bi bi-git"></i>Report an issue</a></li><li><a href="https://ggkuhnle.github.io/fb2nrp-datahandling/blob/main/howto_sandbox/index.qmd" class="toc-action"><i class="bi empty"></i>View source</a></li></ul></div></div>
+    <div class="toc-actions d-sm-block d-md-none"><ul><li><a href="https://github.com/ggkuhnle/fb2nrp-datahandling/issues/new" class="toc-action"><i class="bi bi-github"></i>Report an issue</a></li><li><a href="https://github.com/ggkuhnle/fb2nrp-datahandling/blob/main/howto_sandbox/index.qmd" class="toc-action"><i class="bi empty"></i>View source</a></li></ul></div></div>
     <div class="nav-footer-right">
 <p>Built with Quarto</p>
 </div>

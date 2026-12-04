@@ -150,7 +150,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item">Introduction to Colab &amp; Python (for FB2NEP)</li></ol></nav>
+        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../howto_sandbox/index.html">How-to &amp; sandbox</a></li><li class="breadcrumb-item"><a href="../howto_sandbox/Introduction-Notebook.html">Introduction to Colab &amp; Python (for FB2NEP)</a></li></ol></nav>
         <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
       <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
@@ -187,6 +187,32 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   </li>
       </ul>
   </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" aria-controls="quarto-sidebar-section-2" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-2-label">How-to &amp; sandbox</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-2" aria-labelledby="quarto-sidebar-section-2-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../howto_sandbox/index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">FB2NRP — How‑To &amp; Sandbox (Colab/Jupyter)</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../howto_sandbox/Introduction-Notebook.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text">Introduction to Colab &amp; Python (for FB2NEP)</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../howto_sandbox/Playground.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Playground (Sandbox)</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
     </ul>
     </div>
 </nav>
@@ -197,43 +223,43 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
     <h2 id="toc-title">On this page</h2>
    
   <ul>
-  <li><a href="#what-does-python-code-look-like" id="toc-what-does-python-code-look-like" class="nav-link active" data-scroll-target="#what-does-python-code-look-like"><span class="header-section-number">1</span> 0. What does Python <em>code</em> look like?</a>
+  <li><a href="#what-does-python-code-look-like" id="toc-what-does-python-code-look-like" class="nav-link active" data-scroll-target="#what-does-python-code-look-like">0. What does Python <em>code</em> look like?</a>
   <ul class="collapse">
-  <li><a href="#python-has-commands-and-data" id="toc-python-has-commands-and-data" class="nav-link" data-scroll-target="#python-has-commands-and-data"><span class="header-section-number">1.1</span> Python has <em>commands</em> and <em>data</em></a></li>
-  <li><a href="#what-do-we-mean-by-data" id="toc-what-do-we-mean-by-data" class="nav-link" data-scroll-target="#what-do-we-mean-by-data"><span class="header-section-number">1.2</span> What do we mean by “data”?</a></li>
+  <li><a href="#python-has-commands-and-data" id="toc-python-has-commands-and-data" class="nav-link" data-scroll-target="#python-has-commands-and-data">Python has <em>commands</em> and <em>data</em></a></li>
+  <li><a href="#what-do-we-mean-by-data" id="toc-what-do-we-mean-by-data" class="nav-link" data-scroll-target="#what-do-we-mean-by-data">What do we mean by “data”?</a></li>
   </ul></li>
-  <li><a href="#running-a-cell" id="toc-running-a-cell" class="nav-link" data-scroll-target="#running-a-cell"><span class="header-section-number">2</span> 1. Running a cell</a></li>
-  <li><a href="#what-python-are-we-using" id="toc-what-python-are-we-using" class="nav-link" data-scroll-target="#what-python-are-we-using"><span class="header-section-number">3</span> 2. What Python are we using?</a>
+  <li><a href="#running-a-cell" id="toc-running-a-cell" class="nav-link" data-scroll-target="#running-a-cell">1. Running a cell</a></li>
+  <li><a href="#what-python-are-we-using" id="toc-what-python-are-we-using" class="nav-link" data-scroll-target="#what-python-are-we-using">2. What Python are we using?</a>
   <ul class="collapse">
-  <li><a href="#what-are-libraries-a.k.a.-packagesmodules" id="toc-what-are-libraries-a.k.a.-packagesmodules" class="nav-link" data-scroll-target="#what-are-libraries-a.k.a.-packagesmodules"><span class="header-section-number">3.1</span> What are “libraries” (a.k.a. packages/modules)?</a></li>
-  <li><a href="#variables-storing-and-using-information" id="toc-variables-storing-and-using-information" class="nav-link" data-scroll-target="#variables-storing-and-using-information"><span class="header-section-number">3.2</span> 3. Variables: storing and using information</a></li>
+  <li><a href="#what-are-libraries-a.k.a.-packagesmodules" id="toc-what-are-libraries-a.k.a.-packagesmodules" class="nav-link" data-scroll-target="#what-are-libraries-a.k.a.-packagesmodules">What are “libraries” (a.k.a. packages/modules)?</a></li>
+  <li><a href="#variables-storing-and-using-information" id="toc-variables-storing-and-using-information" class="nav-link" data-scroll-target="#variables-storing-and-using-information">3. Variables: storing and using information</a></li>
   </ul></li>
-  <li><a href="#working-with-small-collections-of-data-lists-and-simple-calculations" id="toc-working-with-small-collections-of-data-lists-and-simple-calculations" class="nav-link" data-scroll-target="#working-with-small-collections-of-data-lists-and-simple-calculations"><span class="header-section-number">4</span> 4. Working with small collections of data: lists and simple calculations</a></li>
-  <li><a href="#first-steps-with-data" id="toc-first-steps-with-data" class="nav-link" data-scroll-target="#first-steps-with-data"><span class="header-section-number">5</span> 5. First steps with data</a></li>
-  <li><a href="#a-first-plot" id="toc-a-first-plot" class="nav-link" data-scroll-target="#a-first-plot"><span class="header-section-number">6</span> 6. A first plot</a></li>
-  <li><a href="#save-your-own-copy-important" id="toc-save-your-own-copy-important" class="nav-link" data-scroll-target="#save-your-own-copy-important"><span class="header-section-number">7</span> 7. Save your own copy (important)</a></li>
-  <li><a href="#if-something-breaks" id="toc-if-something-breaks" class="nav-link" data-scroll-target="#if-something-breaks"><span class="header-section-number">8</span> 8. If something breaks</a></li>
-  <li><a href="#some-further-reading" id="toc-some-further-reading" class="nav-link" data-scroll-target="#some-further-reading"><span class="header-section-number">9</span> 9. Some further reading</a>
+  <li><a href="#working-with-small-collections-of-data-lists-and-simple-calculations" id="toc-working-with-small-collections-of-data-lists-and-simple-calculations" class="nav-link" data-scroll-target="#working-with-small-collections-of-data-lists-and-simple-calculations">4. Working with small collections of data: lists and simple calculations</a></li>
+  <li><a href="#first-steps-with-data" id="toc-first-steps-with-data" class="nav-link" data-scroll-target="#first-steps-with-data">5. First steps with data</a></li>
+  <li><a href="#a-first-plot" id="toc-a-first-plot" class="nav-link" data-scroll-target="#a-first-plot">6. A first plot</a></li>
+  <li><a href="#save-your-own-copy-important" id="toc-save-your-own-copy-important" class="nav-link" data-scroll-target="#save-your-own-copy-important">7. Save your own copy (important)</a></li>
+  <li><a href="#if-something-breaks" id="toc-if-something-breaks" class="nav-link" data-scroll-target="#if-something-breaks">8. If something breaks</a></li>
+  <li><a href="#some-further-reading" id="toc-some-further-reading" class="nav-link" data-scroll-target="#some-further-reading">9. Some further reading</a>
   <ul class="collapse">
-  <li><a href="#a-tiny-taste-of-oop-object-oriented-programming" id="toc-a-tiny-taste-of-oop-object-oriented-programming" class="nav-link" data-scroll-target="#a-tiny-taste-of-oop-object-oriented-programming"><span class="header-section-number">9.1</span> A tiny taste of OOP (Object-Oriented Programming)</a></li>
-  <li><a href="#try-it" id="toc-try-it" class="nav-link" data-scroll-target="#try-it"><span class="header-section-number">9.2</span> Try it</a></li>
+  <li><a href="#a-tiny-taste-of-oop-object-oriented-programming" id="toc-a-tiny-taste-of-oop-object-oriented-programming" class="nav-link" data-scroll-target="#a-tiny-taste-of-oop-object-oriented-programming">A tiny taste of OOP (Object-Oriented Programming)</a></li>
+  <li><a href="#try-it" id="toc-try-it" class="nav-link" data-scroll-target="#try-it">Try it</a></li>
   </ul></li>
-  <li><a href="#further-information-resources" id="toc-further-information-resources" class="nav-link" data-scroll-target="#further-information-resources"><span class="header-section-number">10</span> 10. Further information &amp; resources</a></li>
-  <li><a href="#loading-data-reference" id="toc-loading-data-reference" class="nav-link" data-scroll-target="#loading-data-reference"><span class="header-section-number">11</span> 11. Loading data (reference)</a>
+  <li><a href="#further-information-resources" id="toc-further-information-resources" class="nav-link" data-scroll-target="#further-information-resources">10. Further information &amp; resources</a></li>
+  <li><a href="#loading-data-reference" id="toc-loading-data-reference" class="nav-link" data-scroll-target="#loading-data-reference">11. Loading data (reference)</a>
   <ul class="collapse">
-  <li><a href="#option-a-load-a-small-csv-from-the-web-github-raw" id="toc-option-a-load-a-small-csv-from-the-web-github-raw" class="nav-link" data-scroll-target="#option-a-load-a-small-csv-from-the-web-github-raw"><span class="header-section-number">11.1</span> Option A — Load a small CSV from the web (GitHub raw)</a></li>
-  <li><a href="#option-b-upload-a-file-from-your-computer-colab" id="toc-option-b-upload-a-file-from-your-computer-colab" class="nav-link" data-scroll-target="#option-b-upload-a-file-from-your-computer-colab"><span class="header-section-number">11.2</span> Option B — Upload a file from your computer (Colab)</a></li>
-  <li><a href="#option-c-loadsave-via-google-drive-persistent-across-colab-sessions" id="toc-option-c-loadsave-via-google-drive-persistent-across-colab-sessions" class="nav-link" data-scroll-target="#option-c-loadsave-via-google-drive-persistent-across-colab-sessions"><span class="header-section-number">11.3</span> Option C — Load/save via Google Drive (persistent across Colab sessions)</a></li>
-  <li><a href="#quick-checks-useful-with-any-dataset" id="toc-quick-checks-useful-with-any-dataset" class="nav-link" data-scroll-target="#quick-checks-useful-with-any-dataset"><span class="header-section-number">11.4</span> Quick checks (useful with any dataset)</a></li>
-  <li><a href="#optional-save-a-copy-locally-colab-session-storage" id="toc-optional-save-a-copy-locally-colab-session-storage" class="nav-link" data-scroll-target="#optional-save-a-copy-locally-colab-session-storage"><span class="header-section-number">11.5</span> Optional — Save a copy locally (Colab session storage)</a></li>
+  <li><a href="#option-a-load-a-small-csv-from-the-web-github-raw" id="toc-option-a-load-a-small-csv-from-the-web-github-raw" class="nav-link" data-scroll-target="#option-a-load-a-small-csv-from-the-web-github-raw">Option A — Load a small CSV from the web (GitHub raw)</a></li>
+  <li><a href="#option-b-upload-a-file-from-your-computer-colab" id="toc-option-b-upload-a-file-from-your-computer-colab" class="nav-link" data-scroll-target="#option-b-upload-a-file-from-your-computer-colab">Option B — Upload a file from your computer (Colab)</a></li>
+  <li><a href="#option-c-loadsave-via-google-drive-persistent-across-colab-sessions" id="toc-option-c-loadsave-via-google-drive-persistent-across-colab-sessions" class="nav-link" data-scroll-target="#option-c-loadsave-via-google-drive-persistent-across-colab-sessions">Option C — Load/save via Google Drive (persistent across Colab sessions)</a></li>
+  <li><a href="#quick-checks-useful-with-any-dataset" id="toc-quick-checks-useful-with-any-dataset" class="nav-link" data-scroll-target="#quick-checks-useful-with-any-dataset">Quick checks (useful with any dataset)</a></li>
+  <li><a href="#optional-save-a-copy-locally-colab-session-storage" id="toc-optional-save-a-copy-locally-colab-session-storage" class="nav-link" data-scroll-target="#optional-save-a-copy-locally-colab-session-storage">Optional — Save a copy locally (Colab session storage)</a></li>
   </ul></li>
   </ul>
-<div class="toc-actions"><ul><li><a href="https://ggkuhnle.github.io/fb2nrp-datahandling/issues/new" class="toc-action"><i class="bi bi-git"></i>Report an issue</a></li><li><a href="https://ggkuhnle.github.io/fb2nrp-datahandling/blob/main/howto_sandbox/Introduction-Notebook.ipynb" class="toc-action"><i class="bi empty"></i>View source</a></li></ul></div></nav>
+<div class="toc-actions"><ul><li><a href="https://github.com/ggkuhnle/fb2nrp-datahandling/issues/new" class="toc-action"><i class="bi bi-github"></i>Report an issue</a></li><li><a href="https://github.com/ggkuhnle/fb2nrp-datahandling/blob/main/howto_sandbox/Introduction-Notebook.ipynb" class="toc-action"><i class="bi empty"></i>View source</a></li></ul></div></nav>
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content" tabindex="-1">
 
-<header id="title-block-header" class="quarto-title-block default">
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../howto_sandbox/index.html">How-to &amp; sandbox</a></li><li class="breadcrumb-item"><a href="../howto_sandbox/Introduction-Notebook.html">Introduction to Colab &amp; Python (for FB2NEP)</a></li></ol></nav>
 <div class="quarto-title">
 <h1 class="title">Introduction to Colab &amp; Python (for FB2NEP)</h1>
 </div>
@@ -256,8 +282,8 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <blockquote class="blockquote">
 <p><strong>Tip:</strong> If you see a message like <em>“This notebook was not authored by Google”</em>, click <strong>Run anyway</strong>. Our teaching notebooks are plain text and safe to run in Colab’s sandbox.</p>
 </blockquote>
-<section id="what-does-python-code-look-like" class="level2" data-number="1">
-<h2 data-number="1" class="anchored" data-anchor-id="what-does-python-code-look-like"><span class="header-section-number">1</span> 0. What does Python <em>code</em> look like?</h2>
+<section id="what-does-python-code-look-like" class="level2">
+<h2 class="anchored" data-anchor-id="what-does-python-code-look-like">0. What does Python <em>code</em> look like?</h2>
 <details>
 <summary>
 <strong>What is Python?</strong>
@@ -281,8 +307,8 @@ Anything after a <code>#</code> on a line is a <strong>comment</strong> — it�
 <p>If you see a warning like <em>“This notebook was not authored by Google”</em>, click <strong>Run anyway</strong>.<br>
 Colab runs code safely in the cloud and won’t change anything on your computer.</p>
 </blockquote>
-<section id="python-has-commands-and-data" class="level3" data-number="1.1">
-<h3 data-number="1.1" class="anchored" data-anchor-id="python-has-commands-and-data"><span class="header-section-number">1.1</span> Python has <em>commands</em> and <em>data</em></h3>
+<section id="python-has-commands-and-data" class="level3">
+<h3 class="anchored" data-anchor-id="python-has-commands-and-data">Python has <em>commands</em> and <em>data</em></h3>
 <p>When you run a cell, Python executes <strong>commands</strong> (instructions) that act on <strong>data</strong> (values).</p>
 <ul>
 <li><strong>Commands</strong>: things like <code>print(...)</code>, <code>len(...)</code>, <code>sum(...)</code>, or your own functions.<br>
@@ -295,8 +321,8 @@ Colab runs code safely in the cloud and won’t change anything on your computer
 <span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">"Hello"</span>, name) <span class="co"># command acting on data</span></span>
 <span id="cb3-4"><a href="#cb3-4" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">"n + 2 ="</span>, n <span class="op">+</span> <span class="dv">2</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </section>
-<section id="what-do-we-mean-by-data" class="level3" data-number="1.2">
-<h3 data-number="1.2" class="anchored" data-anchor-id="what-do-we-mean-by-data"><span class="header-section-number">1.2</span> What do we mean by “data”?</h3>
+<section id="what-do-we-mean-by-data" class="level3">
+<h3 class="anchored" data-anchor-id="what-do-we-mean-by-data">What do we mean by “data”?</h3>
 <p><strong>Data</strong> are the values your code works with. Common kinds you’ll see here:</p>
 <ul>
 <li><strong>Numbers</strong>: <code>3</code>, <code>2.5</code> (counts, measurements)</li>
@@ -313,8 +339,8 @@ Colab runs code safely in the cloud and won’t change anything on your computer
 <p>In FB2NEP we mostly use numbers, text labels, and tables (pandas DataFrame) because they map naturally to real datasets (participants × variables). You will also encounter missing values (shown as NaN) — that simply means “no recorded value”.</p>
 </section>
 </section>
-<section id="running-a-cell" class="level2" data-number="2">
-<h2 data-number="2" class="anchored" data-anchor-id="running-a-cell"><span class="header-section-number">2</span> 1. Running a cell</h2>
+<section id="running-a-cell" class="level2">
+<h2 class="anchored" data-anchor-id="running-a-cell">1. Running a cell</h2>
 <p>Click the ▶ icon to the left of a cell, or press <strong>Shift + Enter</strong>.</p>
 <p>Try it now — run the cell below.</p>
 <div id="072b16fa" class="cell">
@@ -328,8 +354,8 @@ Colab runs code safely in the cloud and won’t change anything on your computer
 </div>
 <p>Now <strong>edit</strong> the code above (e.g.&nbsp;change it to <code>2 + 3</code>) and run it again. You should see the new result immediately.</p>
 </section>
-<section id="what-python-are-we-using" class="level2" data-number="3">
-<h2 data-number="3" class="anchored" data-anchor-id="what-python-are-we-using"><span class="header-section-number">3</span> 2. What Python are we using?</h2>
+<section id="what-python-are-we-using" class="level2">
+<h2 class="anchored" data-anchor-id="what-python-are-we-using">2. What Python are we using?</h2>
 <div id="450bad75" class="cell">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb6"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a><span class="co"># ----------------------------------------------</span></span>
 <span id="cb6-2"><a href="#cb6-2" aria-hidden="true" tabindex="-1"></a><span class="co"># Show Python version and executable</span></span>
@@ -338,8 +364,8 @@ Colab runs code safely in the cloud and won’t change anything on your computer
 <span id="cb6-5"><a href="#cb6-5" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">"Python executable:"</span>, sys.executable)      <span class="co"># where Python lives in Colab</span></span>
 <span id="cb6-6"><a href="#cb6-6" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">"Python version:"</span>, sys.version.split()[<span class="dv">0</span>])  <span class="co"># which Python version</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
-<section id="what-are-libraries-a.k.a.-packagesmodules" class="level3" data-number="3.1">
-<h3 data-number="3.1" class="anchored" data-anchor-id="what-are-libraries-a.k.a.-packagesmodules"><span class="header-section-number">3.1</span> What are “libraries” (a.k.a. packages/modules)?</h3>
+<section id="what-are-libraries-a.k.a.-packagesmodules" class="level3">
+<h3 class="anchored" data-anchor-id="what-are-libraries-a.k.a.-packagesmodules">What are “libraries” (a.k.a. packages/modules)?</h3>
 <p><strong>Libraries</strong> are add-on toolboxes for Python. They provide ready-made functions so you don’t have to write everything from scratch.</p>
 <ul>
 <li><strong>Terminology</strong> (you’ll see these used loosely):
@@ -370,8 +396,8 @@ In your current <strong>environment/kernel</strong> (Colab’s runtime or your l
 <span id="cb7-5"><a href="#cb7-5" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">"Matplotlib:"</span>, matplotlib.__version__)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 </section>
-<section id="variables-storing-and-using-information" class="level3" data-number="3.2">
-<h3 data-number="3.2" class="anchored" data-anchor-id="variables-storing-and-using-information"><span class="header-section-number">3.2</span> 3. Variables: storing and using information</h3>
+<section id="variables-storing-and-using-information" class="level3">
+<h3 class="anchored" data-anchor-id="variables-storing-and-using-information">3. Variables: storing and using information</h3>
 <p>A <strong>variable</strong> is a named container that holds a piece of information — such as text, numbers, or data.<br>
 You can give variables meaningful names (e.g.&nbsp;<code>name</code>, <code>year</code>) and then use them in commands.</p>
 <p>In this example: - <strong><code>name = "Jessica"</code></strong> assigns a piece of text (called a <em>string</em>) to the variable <code>name</code>. - <strong><code>year = datetime.now().year</code></strong> automatically retrieves the <em>current year</em> from your computer or Colab environment. - <strong><code>print("Hello", name, "— welcome to FB2NEP", year)</code></strong> combines both variables in one output line.</p>
@@ -387,8 +413,8 @@ You can give variables meaningful names (e.g.&nbsp;<code>name</code>, <code>year
 </div>
 </section>
 </section>
-<section id="working-with-small-collections-of-data-lists-and-simple-calculations" class="level2" data-number="4">
-<h2 data-number="4" class="anchored" data-anchor-id="working-with-small-collections-of-data-lists-and-simple-calculations"><span class="header-section-number">4</span> 4. Working with small collections of data: lists and simple calculations</h2>
+<section id="working-with-small-collections-of-data-lists-and-simple-calculations" class="level2">
+<h2 class="anchored" data-anchor-id="working-with-small-collections-of-data-lists-and-simple-calculations">4. Working with small collections of data: lists and simple calculations</h2>
 <p>In Python, a <strong>list</strong> is an <em>ordered collection</em> of values. It can hold numbers, text, or a mixture of both, and is written inside square brackets <code>[ ]</code>, with items separated by commas.</p>
 <p>In this example, we have a small list of numbers representing, for instance, the <strong>number of fruit portions eaten by four participants</strong>.<br>
 We then use a few <strong>built-in functions</strong> to calculate basic descriptive statistics:</p>
@@ -414,8 +440,8 @@ We then use a few <strong>built-in functions</strong> to calculate basic descrip
 <span id="cb9-9"><a href="#cb9-9" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">"Total:"</span>, total, <span class="st">"Observations:"</span>, n, <span class="st">"Mean:"</span>, mean)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 </section>
-<section id="first-steps-with-data" class="level2" data-number="5">
-<h2 data-number="5" class="anchored" data-anchor-id="first-steps-with-data"><span class="header-section-number">5</span> 5. First steps with data</h2>
+<section id="first-steps-with-data" class="level2">
+<h2 class="anchored" data-anchor-id="first-steps-with-data">5. First steps with data</h2>
 <p><strong>NumPy</strong> is the library Python uses for <strong>numbers and maths with arrays</strong>.<br>
 An array is like a list, but stored very efficiently — so you can do big calculations quickly.</p>
 <p>For example, you can add two arrays together in one go, instead of looping through numbers.<br>
@@ -455,8 +481,8 @@ You can put numbers or text inside, and then quickly look at, sort, filter, or c
 </div>
 <p>Change a number in the table creation above (e.g.&nbsp;one of the heights) and run again. Do you see the change?</p>
 </section>
-<section id="a-first-plot" class="level2" data-number="6">
-<h2 data-number="6" class="anchored" data-anchor-id="a-first-plot"><span class="header-section-number">6</span> 6. A first plot</h2>
+<section id="a-first-plot" class="level2">
+<h2 class="anchored" data-anchor-id="a-first-plot">6. A first plot</h2>
 <p><strong>Matplotlib</strong> is Python’s main tool for making graphs and pictures.<br>
 It lets you draw lines, bars, scatter plots, histograms, and much more.</p>
 <p>Think of it as the <strong>drawing toolbox</strong>:<br>
@@ -478,12 +504,12 @@ It lets you draw lines, bars, scatter plots, histograms, and much more.</p>
 <span id="cb12-11"><a href="#cb12-11" aria-hidden="true" tabindex="-1"></a>plt.show()                   <span class="co"># display the picture</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 </section>
-<section id="save-your-own-copy-important" class="level2" data-number="7">
-<h2 data-number="7" class="anchored" data-anchor-id="save-your-own-copy-important"><span class="header-section-number">7</span> 7. Save your own copy (important)</h2>
+<section id="save-your-own-copy-important" class="level2">
+<h2 class="anchored" data-anchor-id="save-your-own-copy-important">7. Save your own copy (important)</h2>
 <p>Go to <strong>File → Save a copy in Drive</strong>. That creates a personal copy you can edit without affecting the teaching version.</p>
 </section>
-<section id="if-something-breaks" class="level2" data-number="8">
-<h2 data-number="8" class="anchored" data-anchor-id="if-something-breaks"><span class="header-section-number">8</span> 8. If something breaks</h2>
+<section id="if-something-breaks" class="level2">
+<h2 class="anchored" data-anchor-id="if-something-breaks">8. If something breaks</h2>
 <ul>
 <li><strong>Runtime → Restart runtime</strong>, then run cells again from the top.<br>
 </li>
@@ -491,8 +517,8 @@ It lets you draw lines, bars, scatter plots, histograms, and much more.</p>
 </ul>
 <hr>
 </section>
-<section id="some-further-reading" class="level2" data-number="9">
-<h2 data-number="9" class="anchored" data-anchor-id="some-further-reading"><span class="header-section-number">9</span> 9. Some further reading</h2>
+<section id="some-further-reading" class="level2">
+<h2 class="anchored" data-anchor-id="some-further-reading">9. Some further reading</h2>
 <p>These are ideas you’ll meet later. It’s okay if they feel new!</p>
 <ul>
 <li><strong>List</strong>: an ordered collection that you can change.<br>
@@ -529,11 +555,11 @@ It lets you draw lines, bars, scatter plots, histograms, and much more.</p>
 <span id="cb13-21"><a href="#cb13-21" aria-hidden="true" tabindex="-1"></a>unique_fruits <span class="op">=</span> <span class="bu">set</span>(fruits)</span>
 <span id="cb13-22"><a href="#cb13-22" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">"Set (unique):"</span>, unique_fruits)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
-<section id="a-tiny-taste-of-oop-object-oriented-programming" class="level3" data-number="9.1">
-<h3 data-number="9.1" class="anchored" data-anchor-id="a-tiny-taste-of-oop-object-oriented-programming"><span class="header-section-number">9.1</span> A tiny taste of OOP (Object-Oriented Programming)</h3>
+<section id="a-tiny-taste-of-oop-object-oriented-programming" class="level3">
+<h3 class="anchored" data-anchor-id="a-tiny-taste-of-oop-object-oriented-programming">A tiny taste of OOP (Object-Oriented Programming)</h3>
 <p>Think of <strong>OOP</strong> as a way to bundle <strong>data</strong> and the <strong>things you can do with that data</strong> into one unit.</p>
-<section id="core-ideas-mapped-to-our-example" class="level4" data-number="9.1.1">
-<h4 data-number="9.1.1" class="anchored" data-anchor-id="core-ideas-mapped-to-our-example"><span class="header-section-number">9.1.1</span> Core ideas (mapped to our example)</h4>
+<section id="core-ideas-mapped-to-our-example" class="level4">
+<h4 class="anchored" data-anchor-id="core-ideas-mapped-to-our-example">Core ideas (mapped to our example)</h4>
 <ul>
 <li><strong>Class</strong> → a <strong>blueprint</strong> that defines what data an object has and what it can do.<br>
 <em>Example:</em> <code>Hippo</code> is the blueprint.</li>
@@ -547,24 +573,24 @@ It lets you draw lines, bars, scatter plots, histograms, and much more.</p>
 <li><strong><code>self</code></strong> → the current object; it lets methods access the object’s own data.</li>
 </ul>
 </section>
-<section id="why-oop-can-be-useful" class="level4" data-number="9.1.2">
-<h4 data-number="9.1.2" class="anchored" data-anchor-id="why-oop-can-be-useful"><span class="header-section-number">9.1.2</span> Why OOP can be useful</h4>
+<section id="why-oop-can-be-useful" class="level4">
+<h4 class="anchored" data-anchor-id="why-oop-can-be-useful">Why OOP can be useful</h4>
 <ul>
 <li><strong>Encapsulation:</strong> keep related data and actions together (tidy, easier to reason about).</li>
 <li><strong>Reusability:</strong> create many objects from one blueprint (e.g., lots of hippos with different names).</li>
 <li><strong>Extensibility:</strong> add new methods or attributes later without breaking existing code.</li>
 </ul>
 </section>
-<section id="reading-the-hippo-example" class="level4" data-number="9.1.3">
-<h4 data-number="9.1.3" class="anchored" data-anchor-id="reading-the-hippo-example"><span class="header-section-number">9.1.3</span> Reading the Hippo example</h4>
+<section id="reading-the-hippo-example" class="level4">
+<h4 class="anchored" data-anchor-id="reading-the-hippo-example">Reading the Hippo example</h4>
 <ul>
 <li>The class defines what every hippo <strong>has</strong> (<code>name</code>, <code>favourite_food</code>) and what every hippo <strong>does</strong> (<code>introduce</code>, <code>eat</code>).</li>
 <li>When we write <code>h = Hippo("Hildegard", ...)</code>, Python calls <code>__init__</code> to set up that object’s data.</li>
 <li>Calling <code>h.eat("cabbage")</code> runs the <code>eat</code> <strong>method</strong> <em>on that object’s data</em> (via <code>self</code>).</li>
 </ul>
 </section>
-<section id="when-should-you-use-oop-here" class="level4" data-number="9.1.4">
-<h4 data-number="9.1.4" class="anchored" data-anchor-id="when-should-you-use-oop-here"><span class="header-section-number">9.1.4</span> When should you use OOP here?</h4>
+<section id="when-should-you-use-oop-here" class="level4">
+<h4 class="anchored" data-anchor-id="when-should-you-use-oop-here">When should you use OOP here?</h4>
 <p>For most FB2NEP notebooks, <strong>functions + data frames</strong> are enough.<br>
 Use a small class only when it <strong>clarifies structure</strong> (e.g., simulating participants, instruments, or study arms with shared behaviour).</p>
 <hr>
@@ -580,8 +606,8 @@ You won’t need these for this module, but you’ll see them in larger software
 </details>
 </section>
 </section>
-<section id="try-it" class="level3" data-number="9.2">
-<h3 data-number="9.2" class="anchored" data-anchor-id="try-it"><span class="header-section-number">9.2</span> Try it</h3>
+<section id="try-it" class="level3">
+<h3 class="anchored" data-anchor-id="try-it">Try it</h3>
 <ul>
 <li>Make another object: <code>h2 = Hippo("Fiona")</code>; call <code>h2.introduce()</code>.</li>
 <li>Change the behaviour: inside <code>eat</code>, add a line to count how many times the hippo has eaten.</li>
@@ -616,8 +642,8 @@ You won’t need these for this module, but you’ll see them in larger software
 </div>
 </section>
 </section>
-<section id="further-information-resources" class="level2" data-number="10">
-<h2 data-number="10" class="anchored" data-anchor-id="further-information-resources"><span class="header-section-number">10</span> 10. Further information &amp; resources</h2>
+<section id="further-information-resources" class="level2">
+<h2 class="anchored" data-anchor-id="further-information-resources">10. Further information &amp; resources</h2>
 <p>If you’d like to explore beyond this notebook:</p>
 <ul>
 <li><p>📘 <strong>Course-specific projects</strong><br>
@@ -641,13 +667,13 @@ You won’t need these for this module, but you’ll see them in larger software
 </ul>
 <p><em>(These are optional reading — you don’t need to learn everything at once!)</em></p>
 </section>
-<section id="loading-data-reference" class="level2" data-number="11">
-<h2 data-number="11" class="anchored" data-anchor-id="loading-data-reference"><span class="header-section-number">11</span> 11. Loading data (reference)</h2>
+<section id="loading-data-reference" class="level2">
+<h2 class="anchored" data-anchor-id="loading-data-reference">11. Loading data (reference)</h2>
 <blockquote class="blockquote">
 <p><strong>Good to know:</strong> In FB2NEP <strong>teaching notebooks, data are loaded automatically</strong>. You do <em>not</em> need to do this yourself for the module activities. The examples below are here in case you want to practise with your own files.</p>
 </blockquote>
-<section id="option-a-load-a-small-csv-from-the-web-github-raw" class="level3" data-number="11.1">
-<h3 data-number="11.1" class="anchored" data-anchor-id="option-a-load-a-small-csv-from-the-web-github-raw"><span class="header-section-number">11.1</span> Option A — Load a small CSV from the web (GitHub raw)</h3>
+<section id="option-a-load-a-small-csv-from-the-web-github-raw" class="level3">
+<h3 class="anchored" data-anchor-id="option-a-load-a-small-csv-from-the-web-github-raw">Option A — Load a small CSV from the web (GitHub raw)</h3>
 <p>Use this for public CSVs hosted online (fastest way to test).</p>
 <div id="code-csv-web" class="cell">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb15"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb15-1"><a href="#cb15-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> pandas <span class="im">as</span> pd</span>
@@ -656,8 +682,8 @@ You won’t need these for this module, but you’ll see them in larger software
 <span id="cb15-4"><a href="#cb15-4" aria-hidden="true" tabindex="-1"></a>df.head()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 </section>
-<section id="option-b-upload-a-file-from-your-computer-colab" class="level3" data-number="11.2">
-<h3 data-number="11.2" class="anchored" data-anchor-id="option-b-upload-a-file-from-your-computer-colab"><span class="header-section-number">11.2</span> Option B — Upload a file from your computer (Colab)</h3>
+<section id="option-b-upload-a-file-from-your-computer-colab" class="level3">
+<h3 class="anchored" data-anchor-id="option-b-upload-a-file-from-your-computer-colab">Option B — Upload a file from your computer (Colab)</h3>
 <p>Uncomment and run the lines below, then pick a CSV. Colab will store it temporarily in the session.</p>
 <div id="code-csv-upload" class="cell">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb16"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb16-1"><a href="#cb16-1" aria-hidden="true" tabindex="-1"></a><span class="co"># from google.colab import files</span></span>
@@ -669,8 +695,8 @@ You won’t need these for this module, but you’ll see them in larger software
 <span id="cb16-7"><a href="#cb16-7" aria-hidden="true" tabindex="-1"></a><span class="co"># df.head()</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 </section>
-<section id="option-c-loadsave-via-google-drive-persistent-across-colab-sessions" class="level3" data-number="11.3">
-<h3 data-number="11.3" class="anchored" data-anchor-id="option-c-loadsave-via-google-drive-persistent-across-colab-sessions"><span class="header-section-number">11.3</span> Option C — Load/save via Google Drive (persistent across Colab sessions)</h3>
+<section id="option-c-loadsave-via-google-drive-persistent-across-colab-sessions" class="level3">
+<h3 class="anchored" data-anchor-id="option-c-loadsave-via-google-drive-persistent-across-colab-sessions">Option C — Load/save via Google Drive (persistent across Colab sessions)</h3>
 <p>Mount Drive, then read/write using a path in your Drive.</p>
 <div id="code-drive" class="cell">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb17"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb17-1"><a href="#cb17-1" aria-hidden="true" tabindex="-1"></a><span class="co"># from google.colab import drive</span></span>
@@ -683,8 +709,8 @@ You won’t need these for this module, but you’ll see them in larger software
 <span id="cb17-8"><a href="#cb17-8" aria-hidden="true" tabindex="-1"></a><span class="co"># df.to_csv('/content/drive/MyDrive/fb2nep/output.csv', index=False)</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 </section>
-<section id="quick-checks-useful-with-any-dataset" class="level3" data-number="11.4">
-<h3 data-number="11.4" class="anchored" data-anchor-id="quick-checks-useful-with-any-dataset"><span class="header-section-number">11.4</span> Quick checks (useful with any dataset)</h3>
+<section id="quick-checks-useful-with-any-dataset" class="level3">
+<h3 class="anchored" data-anchor-id="quick-checks-useful-with-any-dataset">Quick checks (useful with any dataset)</h3>
 <ul>
 <li>What are the dimensions? What columns exist? Any missing values?</li>
 </ul>
@@ -694,8 +720,8 @@ You won’t need these for this module, but you’ll see them in larger software
 <span id="cb18-3"><a href="#cb18-3" aria-hidden="true" tabindex="-1"></a>df.isna().mean()  <span class="co"># fraction missing per column</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 </section>
-<section id="optional-save-a-copy-locally-colab-session-storage" class="level3" data-number="11.5">
-<h3 data-number="11.5" class="anchored" data-anchor-id="optional-save-a-copy-locally-colab-session-storage"><span class="header-section-number">11.5</span> Optional — Save a copy locally (Colab session storage)</h3>
+<section id="optional-save-a-copy-locally-colab-session-storage" class="level3">
+<h3 class="anchored" data-anchor-id="optional-save-a-copy-locally-colab-session-storage">Optional — Save a copy locally (Colab session storage)</h3>
 <p>Files saved here can be downloaded from the <strong>Files</strong> pane on the left.</p>
 <div id="code-save-local" class="cell">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb19"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb19-1"><a href="#cb19-1" aria-hidden="true" tabindex="-1"></a>df.to_csv(<span class="st">'my_output.csv'</span>, index<span class="op">=</span><span class="va">False</span>)</span>
@@ -1238,11 +1264,11 @@ You won’t need these for this module, but you’ll see them in larger software
 <footer class="footer">
   <div class="nav-footer">
     <div class="nav-footer-left">
-<p>© University of Reading 2025 · Licensed <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+<p>© University of Reading 2025–2026 · Licensed <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
 </div>   
     <div class="nav-footer-center">
       &nbsp;
-    <div class="toc-actions d-sm-block d-md-none"><ul><li><a href="https://ggkuhnle.github.io/fb2nrp-datahandling/issues/new" class="toc-action"><i class="bi bi-git"></i>Report an issue</a></li><li><a href="https://ggkuhnle.github.io/fb2nrp-datahandling/blob/main/howto_sandbox/Introduction-Notebook.ipynb" class="toc-action"><i class="bi empty"></i>View source</a></li></ul></div></div>
+    <div class="toc-actions d-sm-block d-md-none"><ul><li><a href="https://github.com/ggkuhnle/fb2nrp-datahandling/issues/new" class="toc-action"><i class="bi bi-github"></i>Report an issue</a></li><li><a href="https://github.com/ggkuhnle/fb2nrp-datahandling/blob/main/howto_sandbox/Introduction-Notebook.ipynb" class="toc-action"><i class="bi empty"></i>View source</a></li></ul></div></div>
     <div class="nav-footer-right">
 <p>Built with Quarto</p>
 </div>
