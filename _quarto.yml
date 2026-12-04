@@ -6,7 +6,7 @@ project:
 website:
   title: "FB2NRP Data Handling"
   site-url: https://ggkuhnle.github.io/fb2nrp-datahandling/
-  repo-url: https://ggkuhnle.github.io/fb2nrp-datahandling
+  repo-url: https://github.com/ggkuhnle/fb2nrp-datahandling
   repo-actions: [issue, source]
 
   navbar:
@@ -25,9 +25,14 @@ website:
       - section: "Notebooks"
         contents:
           - notebooks/*.ipynb
+      - section: "How-to & sandbox"
+        contents:
+          - howto_sandbox/index.qmd
+          - howto_sandbox/Introduction-Notebook.ipynb
+          - howto_sandbox/Playground.ipynb
 
   page-footer:
-    left: "© University of Reading 2025 · Licensed <a href='https://creativecommons.org/licenses/by/4.0/'>CC BY 4.0</a>"
+    left: "© University of Reading 2025–2026 · Licensed <a href='https://creativecommons.org/licenses/by/4.0/'>CC BY 4.0</a>"
     right: "Built with Quarto"
 
 format:
@@ -35,7 +40,7 @@ format:
     theme: cosmo
     toc: true
     toc-depth: 3
-    number-sections: true
+    number-sections: false
     code-tools: true
     smooth-scroll: true
   # PDFs are just copied as resources; leaving this here is optional
@@ -45,8 +50,5 @@ execute:
   eval: false
 
 resources:
-  - slides/**
   - data/**
-  - metadata/**
-  - assessment/**
 

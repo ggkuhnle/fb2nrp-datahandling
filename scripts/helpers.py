@@ -25,7 +25,7 @@ def simulate_practical_data(seed: int = 11088) -> pd.DataFrame:
     - cereal_arm: bran / cornflakes / muesli
     - food_arm: apple / biscuit / yoghurt
     - bp_change: change in blood pressure (mmHg)
-    - glucose: postprandial blood glucose (arbitrary units)
+    - glucose: postprandial blood glucose (mmol/L)
     - appetite_vas: appetite VAS (0–100)
 
     Parameters
@@ -80,9 +80,47 @@ def simulate_practical_data(seed: int = 11088) -> pd.DataFrame:
         "appetite_vas": appetite,
     })
 
-    
-
     return df
+
+
+# Sampling times (minutes) for the postprandial glucose time course
+GLUCOSE_TIMES = [0, 15, 30, 45, 60, 90, 120]
+
+
+def simulate_glucose_curves(seed: int = 11088, n_per_arm: int = 20) -> pd.DataFrame:
+    """
+    Simulate postprandial blood glucose time courses (long format).
+
+    Each participant eats one of three cereals and has glucose (mmol/L)
+    measured at GLUCOSE_TIMES. The curve rises to a peak at about 30-45
+    minutes and returns towards baseline; cornflakes give the highest peak
+    and bran the lowest.
+
+    Returns
+    -------
+    curves : pandas.DataFrame
+        Columns: id, cereal_arm, time_min, glucose_mmol_l
+        (one row per participant and time point).
+    """
+    rng = np.random.default_rng(seed)
+    t = np.array(GLUCOSE_TIMES, dtype=float)
+    peak_height = {"bran": 1.0, "muesli": 1.4, "cornflakes": 2.2}
+
+    rows = []
+    pid = 0
+    for arm, height in peak_height.items():
+        for _ in range(n_per_arm):
+            pid += 1
+            baseline = rng.normal(5.0, 0.4)
+            h = height * rng.lognormal(0, 0.2)
+            peak_time = rng.normal(40, 5)
+            # Gamma-like rise and fall, scaled so the maximum equals h
+            shape = (t / peak_time) * np.exp(1 - t / peak_time)
+            glucose = baseline + h * shape + rng.normal(0, 0.15, t.size)
+            for ti, gi in zip(t, glucose):
+                rows.append({"id": pid, "cereal_arm": arm,
+                             "time_min": int(ti), "glucose_mmol_l": gi})
+    return pd.DataFrame(rows)
 
 
 # ---------------------------------------------------------------------
@@ -97,7 +135,7 @@ VARIABLES = pd.DataFrame(
         {"variable": "cereal_arm",   "type": "categorical", "description": "Cereal: bran / cornflakes / muesli"},
         {"variable": "food_arm",     "type": "categorical", "description": "Test food: apple / biscuit / yoghurt"},
         {"variable": "bp_change",    "type": "continuous",  "description": "Change in blood pressure (mmHg)"},
-        {"variable": "glucose",      "type": "continuous",  "description": "Postprandial blood glucose (arbitrary units)"},
+        {"variable": "glucose",      "type": "continuous",  "description": "Postprandial blood glucose (mmol/L)"},
         {"variable": "appetite_vas", "type": "continuous",  "description": "Appetite VAS (0–100)"}
     ]
 )

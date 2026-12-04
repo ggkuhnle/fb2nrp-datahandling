@@ -5,10 +5,10 @@ Bootstrap script for the fb2nrp-datahandling repository.
 Responsibilities:
 - Detect the repository root (works both locally and in Colab).
 - Make the scripts/ directory importable so helpers.py can be used.
-- Generate a synthetic dataset using simulate_practical_data().
-- Return:
-    df  : the synthetic dataset as a pandas DataFrame.
-    CTX : a small context object with paths and flags.
+- Return a small context object (CTX) with paths and flags.
+
+The synthetic datasets themselves are generated in the notebook via
+helpers.simulate_practical_data() and helpers.simulate_glucose_curves().
 """
 
 from __future__ import annotations
@@ -16,8 +16,6 @@ from __future__ import annotations
 import sys
 from dataclasses import dataclass
 from pathlib import Path
-
-import pandas as pd  # conventional for data work, even if not used heavily
 
 # ----------------------------------------------------------------------
 # Basic repo metadata
@@ -32,6 +30,7 @@ class Context:
     """Simple container for bootstrap context information."""
     repo_root: Path
     in_colab: bool
+    data_dir: Path
     repo_name: str = REPO_NAME
     repo_url: str = REPO_URL
 
@@ -69,7 +68,7 @@ def _ensure_import_paths(repo_root: Path) -> None:
     This makes it possible to:
         from helpers import simulate_practical_data
     and also:
-        import scripts.bootstrap   # if needed
+        from scripts.helpers import simulate_practical_data
     """
     repo_str = str(repo_root)
     if repo_str not in sys.path:
@@ -93,19 +92,10 @@ def init():
     -----
     - Detect repo root and whether we are in Colab.
     - Add repo_root and scripts/ to sys.path.
-    - Import simulate_practical_data() from scripts/helpers.py.
-    - Generate a synthetic dataset `df` using the given seed.
     - Build and return a Context object.
-
-    Parameters
-    ----------
-    seed : int, optional
-        Random seed for the data simulation (default: 11088).
 
     Returns
     -------
-    df : pandas.DataFrame
-        Synthetic dataset for the practicals.
     CTX : Context
         Context with basic metadata (paths, flags).
     """
@@ -114,5 +104,5 @@ def init():
 
     _ensure_import_paths(repo_root)
 
-    CTX = Context(repo_root=repo_root, in_colab=in_colab)
+    CTX = Context(repo_root=repo_root, in_colab=in_colab, data_dir=repo_root / "data")
     return CTX

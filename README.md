@@ -14,7 +14,10 @@ A rendered Quarto site with Colab launchers is available here:\
 
 ## Structure
 
--   `notebooks/` — interactive teaching notebooks (numbered & titled for clarity)
+-   `notebooks/` — interactive teaching notebooks
+-   `howto_sandbox/` — introduction notebook, playground and Python cheat-sheet
+-   `scripts/` — `bootstrap.py` (environment set-up) and `helpers.py` (synthetic data)
+-   `data/` — pre-computed data used in the notebook
 
 ------------------------------------------------------------------------
 
@@ -27,3 +30,4 @@ git clone https://github.com/ggkuhnle/fb2nrp-datahandling.git
 cd fb2nrp-datahandling 
 pip install -r requirements.txt 
 jupyter notebook notebooks/data_handling.ipynb
+```

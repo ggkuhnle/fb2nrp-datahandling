@@ -14,7 +14,7 @@ import matplotlib.pyplot as plt
 # Stats & modelling (install if missing)
 import scipy.stats as stats
 import statsmodels.api as sm
-import statsmodels.formula_api as smf
+import statsmodels.formula.api as smf
 ```
 
 If a library is missing in Colab:
@@ -32,7 +32,7 @@ If a library is missing in Colab:
 df = pd.read_csv("my_data.csv")
 
 # CSV from GitHub (raw)
-url = "https://raw.githubusercontent.com/ggkuhnke/fb2nep-eoi/main/data/synthetic/fb2nep.csv"
+url = "https://raw.githubusercontent.com/ggkuhnle/fb2nep-epi/main/data/synthetic/fb2nep.csv"
 df = pd.read_csv(url)
 
 # Save

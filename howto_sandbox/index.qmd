@@ -1,5 +1,5 @@
 ---
-title: "FB2NEP — How‑To & Sandbox (Colab/Jupyter)"
+title: "FB2NRP — How‑To & Sandbox (Colab/Jupyter)"
 format:
   html:
     toc: true
@@ -20,15 +20,15 @@ date-format: "D MMMM YYYY"
 **Open the notebooks directly in Colab:**
 
 - **Introduction Notebook**  
-  [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ggkuhnle/fb2nep-epi/blob/main/howto_sandbox/Introduction-Notebook.ipynb) · [View on GitHub](https://github.com/ggkuhnle/fb2nep-epi/blob/main/howto_sandbox/Introduction-Notebook.ipynb)
+  [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ggkuhnle/fb2nrp-datahandling/blob/main/howto_sandbox/Introduction-Notebook.ipynb) · [View on GitHub](https://github.com/ggkuhnle/fb2nrp-datahandling/blob/main/howto_sandbox/Introduction-Notebook.ipynb)
 
 - **Playground (Sandbox)**  
-  [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ggkuhnle/fb2nep-epi/blob/main/howto_sandbox/Playground.ipynb) · [View on GitHub](https://github.com/ggkuhnle/fb2nep-epi/blob/main/howto_sandbox/Playground.ipynb)
+  [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ggkuhnle/fb2nrp-datahandling/blob/main/howto_sandbox/Playground.ipynb) · [View on GitHub](https://github.com/ggkuhnle/fb2nrp-datahandling/blob/main/howto_sandbox/Playground.ipynb)
 
 **Printable cheat‑sheet:**  
 - [python‑cheatsheet.md](python-cheatsheet.md) (open “Raw”, then save/print)
 
-> If you **fork** or use a different repository, update the links by replacing `ggkuhnle/fb2nep-epi` with your repo slug.
+> If you **fork** or use a different repository, update the links by replacing `ggkuhnle/fb2nrp-datahandling` with your repo slug.
 
 <details>
 <summary><strong>What does “fork” mean on GitHub?</strong></summary>
@@ -42,7 +42,7 @@ You can change it freely **without affecting the original**. Your fork can still
 - You plan to customise and maybe propose changes back later (via pull requests).
 
 **How to fork (GitHub web):**
-1. Open the original repo (e.g. `https://github.com/ggkuhnle/fb2nep-epi`).
+1. Open the original repo (e.g. `https://github.com/ggkuhnle/fb2nrp-datahandling`).
 2. Click **Fork** (top-right) → choose your account → **Create fork**.
 3. You now have `https://github.com/<YOUR-USER>/<YOUR-REPO>`.
 
@@ -62,11 +62,12 @@ Replace the `owner/repo` part with your fork’s **repo slug**:
 - On GitHub: open your fork and click **Sync fork** / **Fetch upstream**.
 - With Git (advanced):  
   ```bash
-  git remote add upstream https://github.com/ggkuhnle/fb2nep-epi.git
+  git remote add upstream https://github.com/ggkuhnle/fb2nrp-datahandling.git
   git fetch upstream
   git checkout main
   git merge upstream/main
   git push
+  ```
 </details>
 
 ---
@@ -114,6 +115,6 @@ If you prefer local execution:
 
 - How to run Python cells safely in the cloud (Colab).  
 - How to make small edits and immediately see their effect.  
-- How to generate simple synthetic data and make basic plots & analyses you’ll reuse in FB2NEP.
+- How to generate simple synthetic data and make basic plots & analyses you’ll reuse in FB2NRP.
 
 Now jump into the **Introduction Notebook** first, then play in the **Playground**.
