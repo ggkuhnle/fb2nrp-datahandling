@@ -26,3 +26,14 @@ You may also download the notebook and run it locally in Jupyter if you prefer.
 <a href="https://colab.research.google.com/github/ggkuhnle/fb2nrp-datahandling/blob/main/notebooks/data_handling.ipynb" target="_blank">
   <img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open data handling workbook in Colab">
 </a>
+
+### Alternative: Binder (no Google account needed)
+
+<a href="https://mybinder.org/v2/gh/ggkuhnle/fb2nrp-datahandling/main?labpath=notebooks%2Fdata_handling.ipynb" target="_blank">
+  <img src="https://mybinder.org/badge_logo.svg" alt="Open data handling workbook in Binder">
+</a>
+
+Binder opens the workbook in JupyterLab in your browser.
+
+- Starting can take **several minutes**, particularly after the materials have been updated.
+- Sessions are **temporary** and close when left idle. **Download your notebook** (File → Download) to keep your work.

@@ -23,7 +23,9 @@ A rendered Quarto site with Colab launchers is available here:\
 
 ## Quick start
 
--   Open notebooks in Google Colab via the website, or clone locally:
+-   Open notebooks in Google Colab via the website, in Binder, or clone locally:
+
+[![Open in Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/ggkuhnle/fb2nrp-datahandling/main?labpath=notebooks%2Fdata_handling.ipynb)
 
 ```bash 
 git clone https://github.com/ggkuhnle/fb2nrp-datahandling.git 

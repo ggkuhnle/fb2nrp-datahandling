@@ -17,13 +17,13 @@ date-format: "D MMMM YYYY"
 
 ## Quick links
 
-**Open the notebooks directly in Colab:**
+**Open the notebooks directly in Colab or Binder** (Binder needs no account, but is slower to start and does not keep your work):
 
 - **Introduction Notebook**  
-  [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ggkuhnle/fb2nrp-datahandling/blob/main/howto_sandbox/Introduction-Notebook.ipynb) · [View on GitHub](https://github.com/ggkuhnle/fb2nrp-datahandling/blob/main/howto_sandbox/Introduction-Notebook.ipynb)
+  [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ggkuhnle/fb2nrp-datahandling/blob/main/howto_sandbox/Introduction-Notebook.ipynb) · [![Open in Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/ggkuhnle/fb2nrp-datahandling/main?labpath=howto_sandbox%2FIntroduction-Notebook.ipynb) · [View on GitHub](https://github.com/ggkuhnle/fb2nrp-datahandling/blob/main/howto_sandbox/Introduction-Notebook.ipynb)
 
 - **Playground (Sandbox)**  
-  [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ggkuhnle/fb2nrp-datahandling/blob/main/howto_sandbox/Playground.ipynb) · [View on GitHub](https://github.com/ggkuhnle/fb2nrp-datahandling/blob/main/howto_sandbox/Playground.ipynb)
+  [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ggkuhnle/fb2nrp-datahandling/blob/main/howto_sandbox/Playground.ipynb) · [![Open in Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/ggkuhnle/fb2nrp-datahandling/main?labpath=howto_sandbox%2FPlayground.ipynb) · [View on GitHub](https://github.com/ggkuhnle/fb2nrp-datahandling/blob/main/howto_sandbox/Playground.ipynb)
 
 **Printable cheat‑sheet:**  
 - [python‑cheatsheet.md](python-cheatsheet.md) (open “Raw”, then save/print)
