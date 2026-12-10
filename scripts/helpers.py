@@ -27,6 +27,9 @@ def simulate_practical_data(seed: int = 11088) -> pd.DataFrame:
     - bp_change: change in blood pressure (mmHg)
     - glucose: postprandial blood glucose (mmol/L)
     - appetite_vas: appetite VAS (0–100)
+    - insulin: postprandial insulin (mU/L); log-normal, so mean > median
+    - snacks_24h: number of snacks eaten in the 24 h after the test food;
+      a count (Poisson)
 
     Parameters
     ----------
@@ -69,6 +72,23 @@ def simulate_practical_data(seed: int = 11088) -> pd.DataFrame:
     )
     appetite = np.clip(appetite, 0, 100)
 
+    # The two outcomes below are drawn last so that the columns above stay
+    # identical to earlier versions of the workbook.
+
+    # Insulin: log-normal (right-skewed, strictly positive). Cornflakes give a
+    # larger response than bran. The effect is multiplicative on the raw scale,
+    # i.e. additive on the log scale.
+    log_shift = (
+        (cereal_arm == "cornflakes") * 0.4
+        - (cereal_arm == "bran") * 0.2
+    )
+    insulin = np.exp(rng.normal(np.log(40) + log_shift, 0.5, n))
+
+    # Snacks in the next 24 h: a count (Poisson); apple lowers and biscuit
+    # raises the rate.
+    rate = 2.0 * np.exp(-0.5 * (food_arm == "apple") + 0.3 * (food_arm == "biscuit"))
+    snacks_24h = rng.poisson(rate)
+
     df = pd.DataFrame({
         "sex": sex,
         "age": age,
@@ -78,6 +98,8 @@ def simulate_practical_data(seed: int = 11088) -> pd.DataFrame:
         "bp_change": bp_change,
         "glucose": glucose,
         "appetite_vas": appetite,
+        "insulin": insulin,
+        "snacks_24h": snacks_24h,
     })
 
     return df
@@ -136,6 +158,8 @@ VARIABLES = pd.DataFrame(
         {"variable": "food_arm",     "type": "categorical", "description": "Test food: apple / biscuit / yoghurt"},
         {"variable": "bp_change",    "type": "continuous",  "description": "Change in blood pressure (mmHg)"},
         {"variable": "glucose",      "type": "continuous",  "description": "Postprandial blood glucose (mmol/L)"},
-        {"variable": "appetite_vas", "type": "continuous",  "description": "Appetite VAS (0–100)"}
+        {"variable": "appetite_vas", "type": "continuous",  "description": "Appetite VAS (0–100)"},
+        {"variable": "insulin",      "type": "continuous",  "description": "Postprandial insulin (mU/L); right-skewed (log-normal)"},
+        {"variable": "snacks_24h",   "type": "count",       "description": "Number of snacks in the 24 h after the test food (Poisson)"}
     ]
 )
